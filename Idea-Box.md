@@ -2,3 +2,4 @@
 * Merge a debugger in with the agent monitor; add ability to debug on a particular agent (Seth)
   * `ask-concurrent` is a pain for debugging, but rarely used
 * Auto-complete/docstrings for extensions
+* Auto-translate through Google Translate (as since in Ken Kahn's demo), for which corrections can be contributed by users (Corey)
