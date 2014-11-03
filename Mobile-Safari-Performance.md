@@ -34,8 +34,7 @@ It would reflect a significant architectural change in the application, however,
 
 ## The Event Loop
 Tortoise runs by installing a timer using `setTimeout` and periodically calling the update method `goForever()`.
-This method does the meat of calculating world changes and updating the view.
-
+This method does the meat of calculating world changes and updating the view. 
 In Chrome, we find that the `goForever()` method which runs the main event loops runs in 100-150ms.
 In Safari, the `goForever()` method takes at least 350ms. 
 In the iOS Simulator, the `goForever()` method takes about 3s.
