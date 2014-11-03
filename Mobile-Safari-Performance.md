@@ -39,7 +39,6 @@ This method does the meat of calculating world changes and updating the view.
 In Chrome, we find that the `goForever()` method which runs the main event loops runs in 100-150ms.
 In Safari, the `goForever()` method takes at least 350ms. 
 In the iOS Simulator, the `goForever()` method takes about 3s.
-In iOS, when the simulation is not running (go turned off), this method takes about 100ms to run.
 
 Additionally, differences in the precision of `setTimeout` affect the event loop.
 While `setTimeout` takes a number of milliseconds to wait before calling the function, the actual number of milliseconds waited varies greatly by browser.
