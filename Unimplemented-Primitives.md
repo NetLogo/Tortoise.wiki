@@ -5,10 +5,10 @@
   * approximate-rgb
   * asin
   * at-points
-  * <breeds>-at
+  * **breeds**-at
   * carefully
   * clear-links
-  * create-ordered-<breeds>
+  * create-ordered-**breeds**
   * date-and-time
   * diffuse4
   * downhill
@@ -18,7 +18,7 @@
   * error-message
   * extract-hsb
   * extract-rgb
-  * hatch-<breeds>
+  * hatch-**breeds**
   * home
   * hsb
   * in-cone
@@ -58,7 +58,7 @@
   * shuffle
   * sort-by
   * sort-on
-  * sprout-<breeds>
+  * sprout-**breeds**
   * standard-deviation
   * startup
   * tan
