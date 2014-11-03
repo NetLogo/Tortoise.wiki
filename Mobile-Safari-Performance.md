@@ -7,7 +7,7 @@ The sections below add a bit more color to the following key points:
 * Mobile safari is a slower browser using more limited hardware and is disproportionately slower to execute non-optimized Javascript.
 * Moving computation onto a separate thread would ameliorate some of these problems, but would take serious time and thought.
 * An improved event loop may help to provide a better user experience, and is in the pipeline to be released alongside authoring.
-* Setting the speed-slider to a lower speed is a temporary work around that may help some models perform substantially better.
+* Setting the speed-slider to a lower speed is a temporary work around that _may_ give a more responsive user experience.
 
 ## Delayed Javascript optimization
 Tortoise Javascript has not been optimized for performance.
