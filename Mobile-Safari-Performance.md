@@ -70,3 +70,6 @@ I have done a [simple array benchmark](http://jsperf.com/array-push-vs-unshift-v
 ```
 
 Array operations are relatively common in Tortoise code, and this benchmark shows that might expect desktop chrome to be *at least* 4-5 times faster than Mobile Safari. 
+
+This was _not_ tested in Chrome for iOS.
+It is unlikely that Chrome for iOS would result in measurably different performance from Mobile Safari, given that both use the same backend components.
