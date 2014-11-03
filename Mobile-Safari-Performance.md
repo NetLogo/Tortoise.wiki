@@ -4,7 +4,7 @@ The goal of this page is to assess performance and/or functionality differences 
 ## Summary
 The sections below add a bit more color to the following key points:
 * Tortoise has not yet been optimized for either CPU or Memory performance.
-* Mobile safari is a slower browser running on more limited hardware and is disproportionately slower running non-optimized Javascript.
+* Mobile safari is a slower browser using more limited hardware and is disproportionately slower to execute non-optimized Javascript.
 * Moving computation onto a separate thread would ameliorate some of these problems, but would take serious time and thought.
 * An improved event loop may help to provide a better user experience, and is in the pipeline to be released alongside authoring.
 * Setting the speed-slider to a lower speed is a temporary work around that may help some models perform substantially better.
