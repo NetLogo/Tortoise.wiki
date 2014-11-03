@@ -1,3 +1,5 @@
+This page notates which primitives are missing and a rough roadmap for when (sequentially) I plan to implement them.
+
 #### Priority
 
   * acos
