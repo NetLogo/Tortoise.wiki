@@ -42,4 +42,4 @@ Here is our current list of features that need to be implemented before we will 
 ## Can I use Tortoise on my iPad or Chromebook?
 You are welcome to try it!
 We know that performance on the iPad is slow at the moment, but we believe that it can run the same models as on a desktop browser.
-If you encounter any issues while using the iPad that are different from the desktop, please let us know by [opening an issue](https://github.com/NetLogo/Tortoise/issues/new)
+If you encounter any issues while using the iPad that are different from the desktop, please let us know by [opening an issue](https://github.com/NetLogo/Tortoise/issues/new).
