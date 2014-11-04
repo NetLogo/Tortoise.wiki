@@ -21,22 +21,25 @@ To that end, users can embed Tortoise models within their web pages.
 Additionally, users can create standalone pages which can be used with no internet connection.
 
 Here is our current list of features that need to be implemented before we will consider Tortoise to be a fully-functional replacement for applets:
- * [ ] agent engine
-   * [ ] math, trigonometry, statistics
-   * [ ] distances and angles
-   * [ ] import-world
-   * [ ] export-world
-   * [ ] world resizing
-   * [ ] file I/O
-   * [ ] miscellaneous primitives
- * [ ] renderer/GUI
-   * [ ] perspectives  (watch, watch-me, follow, ride)
-   * [ ] drawing layer (stamp, draw-line)
-   * [ ] runtime error handling
- * [ ] compiler
-   * [ ] refactoring so front end stands alone
-   * [ ] control structures
- * [ ] interface widgets:
-   * [ ] output area
+ * agent engine
+   * math, trigonometry, statistics
+   * distances and angles
+   * import-world
+   * export-world
+   * world resizing
+   * file I/O
+   * miscellaneous primitives
+ * renderer/GUI
+   * perspectives  (watch, watch-me, follow, ride)
+   * drawing layer (stamp, draw-line)
+   * runtime error handling
+ * compiler
+   * refactoring so front end stands alone
+   * control structures
+ * interface widgets:
+   * output area
 
 ## Can I use Tortoise on my iPad or Chromebook?
+You are welcome to try it!
+We know that performance on the iPad is slow at the moment, but we believe that it can run the same models as on a desktop browser.
+If you encounter any issues while using the iPad that are different from the desktop, please let us know by [opening an issue](https://github.com/NetLogo/Tortoise/issues/new)
