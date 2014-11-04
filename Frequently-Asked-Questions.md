@@ -7,11 +7,35 @@ In general, the following NetLogo features are not available on Tortoise and are
 * BehaviorSpace
 * HubNet
 * 3D
+* System dynamics modeler
+* Shapes editor
+* NetLogo dictionary support
+* Save to `.nlogo` file
 
 There are also a number of miscellaneous NetLogo primitives which have not been implemented in Tortoise.
 Models which use any of those primitives will not work.
 
 ## Can I use Tortoise to replace java applets?
-Soon, hopefully
+One of tortoise's major goals is to replace java applets.
+To that end, users can embed Tortoise models within their web pages.
+Additionally, users can create standalone pages which can be used with no internet connection.
+
+Here is our current list of features that need to be implemented before we will consider Tortoise to be a fully-functional replacement for applets:
+ * [ ] agent engine
+   * [ ] math, trigonometry, statistics
+   * [ ] distances and angles
+   * [ ] import-world
+   * [ ] export-world
+   * [ ] world resizing
+   * [ ] file I/O
+   * [ ] miscellaneous primitives
+ * [ ] renderer/GUI
+   * [ ] perspectives (watch, watch-me, follow, ride)
+   * [ ] runtime error handling
+ * [ ] compiler
+   * [ ] refactoring so front end stands alone
+   * [ ] control structures
+ * [ ] interface widgets:
+   * [ ] output area
 
 ## Can I use Tortoise on my iPad or Chromebook?
