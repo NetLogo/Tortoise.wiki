@@ -30,7 +30,8 @@ Here is our current list of features that need to be implemented before we will 
    * [ ] file I/O
    * [ ] miscellaneous primitives
  * [ ] renderer/GUI
-   * [ ] perspectives (watch, watch-me, follow, ride)
+   * [ ] perspectives  (watch, watch-me, follow, ride)
+   * [ ] drawing layer (stamp, draw-line)
    * [ ] runtime error handling
  * [ ] compiler
    * [ ] refactoring so front end stands alone
