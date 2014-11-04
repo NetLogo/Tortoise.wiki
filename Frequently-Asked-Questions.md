@@ -18,7 +18,7 @@ Models which use any of those primitives will not work.
 ## Can I use Tortoise to replace java applets?
 One of tortoise's major goals is to replace java applets.
 To that end, users can embed Tortoise models within their web pages.
-Additionally, users can create standalone pages which can be used with no internet connection.
+Additionally, users can [create standalone pages](http://li425-91.members.linode.com:9000/create-standalone) which can be used with no internet connection.
 
 Here is our current list of features that need to be implemented before we will consider Tortoise to be a fully-functional replacement for applets:
  * agent engine
@@ -38,6 +38,7 @@ Here is our current list of features that need to be implemented before we will 
    * control structures
  * interface widgets:
    * output area
+ * Web hosting
 
 ## Can I use Tortoise on my iPad or Chromebook?
 You are welcome to try it!
