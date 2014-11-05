@@ -12,11 +12,11 @@ In general, the following NetLogo features are not available on Tortoise and are
 * NetLogo dictionary support
 * Save to `.nlogo` file
 
-There are also a number of miscellaneous NetLogo primitives which have not been implemented in Tortoise.
-Models which use any of those primitives will not work.
+There are also a number of miscellaneous NetLogo primitives that have not been implemented in Tortoise.
+Models which use any of those primitives will not work.  You can see more information about missing primitives [here](https://github.com/NetLogo/Tortoise/wiki/Unimplemented-Primitives).
 
-## Can I use Tortoise to replace java applets?
-One of tortoise's major goals is to replace java applets.
+## Can I use Tortoise to replace Java applets?
+One of Tortoise's major goals is to replace Java applets.
 To that end, users can  [create standalone pages](http://li425-91.members.linode.com:9000/create-standalone) which can be used with no internet connection.
 Additionally, users can embed Tortoise models in another web page using an iframe.
 If you are interested in embedding Tortoise on your web page, please [contact the CCL](http://ccl.northwestern.edu/#Contact) for more information. 
