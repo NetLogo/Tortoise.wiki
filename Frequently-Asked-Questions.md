@@ -17,7 +17,7 @@ A model that references any unimplemented primitive cannot be automatically conv
 
 ## Can I use Tortoise to replace Java applets?
 Indeed, one of Tortoise's major goals is precisely to replace Java applets.
-To that end, users can [create standalone Tortoise pages](http://li425-91.members.linode.com:9000/create-standalone) that can be saved and then used even in absence of an internet connection. Of course, conversion of models is, as noted above, not guaranteed.  The converter should tell you if something won't convert.  If you find that a model converts and doesn't work correctly, please let us know.
+To that end, users can [create standalone Tortoise pages](http://li425-91.members.linode.com:9000/create-standalone) that can be saved and then used even in absence of an internet connection. Of course, conversion of models is, as noted above, not guaranteed.  The converter should tell you if something won't convert.  If you find that a model converts and doesn't work correctly, [please let us know](https://github.com/NetLogo/Tortoise/issues/new).
 
 Along those same lines, it is worth noting that Tortoise models can be embedded into other web pages with iframes.
 
@@ -35,4 +35,4 @@ Here is our current list of features that need to be implemented before we will 
 
 ## Can I use Tortoise on my iPad or Chromebook?
 You are welcome to try it!
-We know that performance on the iPad is slow at the moment, but, in terms of what functionality works and what functionality doesn't work, it should be the same across all platforms.  Please let us know if you find that not to be the case, which you can do by [opening an issue](https://github.com/NetLogo/Tortoise/issues/new).
+We know that performance on the iPad is slow at the moment, but, in terms of what functionality works and what functionality doesn't work, it should be the same across all platforms.  [Please let us know](https://github.com/NetLogo/Tortoise/issues/new) if you find that not to be the case.
