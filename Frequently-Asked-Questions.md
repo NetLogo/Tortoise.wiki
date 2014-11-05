@@ -16,9 +16,10 @@ There are also a number of assorted NetLogo primitives that have not yet been im
 A model that references any unimplemented primitive cannot be automatically converted by us.  However, we have found that one can usually get a model working passably—if not perfectly—by removing references to troublesome primitives and replacing them with the equivalent NetLogo code.  More information on the currently-unimplemented primitives can be found [here](https://github.com/NetLogo/Tortoise/wiki/Unimplemented-Primitives).
 
 ## Can I use Tortoise to replace Java applets?
-One of Tortoise's major goals is to replace Java applets.
-To that end, users can  [create standalone Tortoise pages](http://li425-91.members.linode.com:9000/create-standalone) that can be saved and then used even in absence of an internet connection.
-Additionally, users can embed Tortoise models in another web page using an iframe.
+Indeed, one of Tortoise's major goals is precisely to replace Java applets.
+To that end, users can [create standalone Tortoise pages](http://li425-91.members.linode.com:9000/create-standalone) that can be saved and then used even in absence of an internet connection. Of course, conversion of models is, as noted above, not guaranteed.  The converter should tell you if something won't convert.  If you find that a model converts and doesn't work correctly, please let us know.
+
+Along those same lines, it is worth noting that Tortoise models can be embedded into other web pages with iframes.
 
 Here is our current list of features that need to be implemented before we will consider Tortoise to be a fully-functional replacement for applets:
  * agent engine
