@@ -23,8 +23,7 @@ Along those same lines, it is worth noting that Tortoise models can be embedded 
 
 Here is our current list of features that need to be implemented before we will consider Tortoise to be a fully-functional replacement for applets:
  * agent engine
-   * import-world
-   * export-world
+   * import-world / export-world
    * file I/O
    * miscellaneous primitives
  * renderer/GUI
