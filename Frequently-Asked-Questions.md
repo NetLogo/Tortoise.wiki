@@ -13,7 +13,7 @@ In general, the following NetLogo features are not available on Tortoise and are
 * Save to `.nlogo` file
 
 There are also a number of miscellaneous NetLogo primitives that have not been implemented in Tortoise.
-Models which use any of those primitives will not work.  You can see more information about missing primitives [here](https://github.com/NetLogo/Tortoise/wiki/Unimplemented-Primitives).
+A model that references any unimplemented primitive cannot be automatically converted by us.  However, we have found that one can usually get a model working passably—if not perfectly—by removing references to troublesome primitives and sometimes replacing them with the equivalent NetLogo code.  More information on the currently-unimplemented primitives can be found [here](https://github.com/NetLogo/Tortoise/wiki/Unimplemented-Primitives).
 
 ## Can I use Tortoise to replace Java applets?
 One of Tortoise's major goals is to replace Java applets.
