@@ -1,6 +1,6 @@
 ## Will my model run well in Tortoise? How soon?
 It depends on your model.
-Many of the models in the NetLogo library are running in Tortoise, but we still have some that are not.
+We find that most of the models in the NetLogo Models Library do convert correctly, but there is still a sizable minority that does not.
 In general, the following NetLogo features are not available on Tortoise and are not likely to be until sometime in 2015 (at the earliest):
 * Extensions
 * File I/O (including import/export world)
