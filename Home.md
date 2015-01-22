@@ -1,1 +1,1 @@
-Welcome to the Tortoise wiki!
+Welcome to the Tortoise wiki!  If you have questions about Tortoise, the [FAQ](https://github.com/NetLogo/Tortoise/wiki/Frequently-Asked-Questions) and [general overview page](https://github.com/NetLogo/NetLogo/wiki/Tortoise) are great places to start!
