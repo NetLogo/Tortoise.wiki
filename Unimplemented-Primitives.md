@@ -8,7 +8,6 @@ This page notates which primitives are missing and a rough roadmap for when (seq
   * asin
   * at-points
   * **breeds**-at
-  * carefully
   * clear-links
   * create-ordered-**breeds**
   * date-and-time
@@ -16,8 +15,6 @@ This page notates which primitives are missing and a rough roadmap for when (seq
   * downhill
   * downhill4
   * e
-  * error
-  * error-message
   * extract-hsb
   * extract-rgb
   * hatch-**breeds**
