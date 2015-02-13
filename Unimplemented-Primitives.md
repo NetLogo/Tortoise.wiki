@@ -108,7 +108,7 @@ Stuff that's "High" and "Medium" priority is expected to be in Tortoise v1.0.
   * runresult
   * with-local-randomness
 
-#### Extreme Stuff (Priority: Lowest)
+#### Satanic (Priority: Lowest)
 
   * ask-concurrent
   * beep
