@@ -1,6 +1,8 @@
 This page notates which primitives are missing and a rough roadmap for when (sequentially) I plan to implement them.
 
-#### Priority
+Stuff that's "High" and "Medium" priority is expected to be in Tortoise v1.0.
+
+#### Pivotal (Priority: High)
 
   * acos
   * approximate-hsb
@@ -40,6 +42,7 @@ This page notates which primitives are missing and a rough roadmap for when (seq
   * min-n-of
   * modes
   * netlogo-applet?
+  * netlogo-web? (new prim)
   * netlogo-version
   * patch-at-heading-and-distance
   * patch-size
@@ -63,59 +66,58 @@ This page notates which primitives are missing and a rough roadmap for when (seq
   * tan
   * uphill
   * uphill4
-  * wait
   * with-max
   * with-min
   * wrap-color
 
-#### Priority-but-Trickier
-
-  * extract-hsb
-  * extract-rgb
-  * layout-circle
-  * layout-radial
-  * layout-tutte
-  * new-seed
-  * with-local-randomness
-
-#### View-Centric
+#### View-Centric (Priority: Medium)
 
   * clear-drawing
   * clear-output
-  * display
-  * inspect
-  * no-display
   * pen-erase
-  * __set-line-thickness
   * set-patch-size
   * stamp
   * stamp-erase
 
-#### User I/O
+#### User I/O (Priority: Medium)
 
-  * beep
   * output-show
   * output-type
   * output-write
   * print
-  * read-from-string
   * show
   * type
   * user-input
   * user-message
   * user-one-of
   * user-yes-or-no?
+  * user-file
   * write
 
-#### Extreme Stuff
+#### Sorcery (Priority: Low)
+
+  * export-world
+  * import-world
+  * inspect
+  * layout-circle
+  * layout-radial
+  * layout-tutte
+  * new-seed
+  * read-from-string
+  * run
+  * runresult
+  * with-local-randomness
+
+#### Extreme Stuff (Priority: Lowest)
 
   * ask-concurrent
+  * beep
+  * display
   * export-all-plots
   * export-interface
   * export-output
   * export-plot
   * export-view
-  * export-world
   * file-at-end?
   * file-close
   * file-close-all
@@ -157,7 +159,6 @@ This page notates which primitives are missing and a rough roadmap for when (seq
   * import-drawing
   * import-pcolors
   * import-pcolors-rgb
-  * import-world
   * movie-cancel
   * movie-close
   * movie-grab-interface
@@ -165,8 +166,10 @@ This page notates which primitives are missing and a rough roadmap for when (seq
   * movie-set-frame-rate
   * movie-start
   * movie-status
+  * no-display
   * set-current-directory
+  * __set-line-thickness (should be removed from language, probably)
   * user-directory
-  * user-file
   * user-new-file
+  * wait
   * without-interruption
