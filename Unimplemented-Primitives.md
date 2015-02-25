@@ -2,7 +2,7 @@ This page notates which primitives are missing and a rough roadmap for when (seq
 
 Stuff that's "High" and "Medium" priority is expected to be in Tortoise v1.0.
 
-#### Pivotal (Priority: High)
+#### Essential (Priority: High)
 
   * acos
   * approximate-hsb
