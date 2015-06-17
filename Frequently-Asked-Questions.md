@@ -27,11 +27,8 @@ Here is our current list of features that need to be implemented before we will 
    * file I/O
    * miscellaneous primitives
  * renderer/GUI
-   * perspectives  (follow, ride)
    * drawing layer (stamp, draw-line)
    * better runtime error handling
- * interface widgets:
-   * output area
 
 ## Can I use Tortoise on my iPad or Chromebook?
 You are welcome to try it!
