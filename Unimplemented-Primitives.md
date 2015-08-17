@@ -9,7 +9,6 @@
   * downhill
   * downhill4
   * extract-hsb
-  * hatch-**breeds**
   * home
   * hsb
   * in-cone
@@ -31,7 +30,6 @@
   * shuffle
   * sort-by
   * sort-on
-  * sprout-**breeds**
   * uphill
   * uphill4
   * with-max
