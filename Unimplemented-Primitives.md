@@ -1,59 +1,30 @@
-This page notates which primitives are missing and a rough roadmap for when (sequentially) I plan to implement them.
-
-Stuff that's "High" and "Medium" priority is expected to be in Tortoise v1.0.
-
 #### Essential (Priority: High)
 
-  * acos
   * approximate-hsb
   * approximate-rgb
-  * asin
   * at-points
   * **breeds**-at
-  * clear-links
-  * create-ordered-**breeds**
   * date-and-time
   * diffuse4
   * downhill
   * downhill4
-  * e
   * extract-hsb
-  * extract-rgb
   * hatch-**breeds**
   * home
   * hsb
   * in-cone
-  * is-agent?
-  * is-agentset?
-  * is-directed-link?
-  * is-link-set?
-  * is-list?
-  * is-number?
-  * is-patch?
-  * is-patch-set?
-  * is-turtle-set?
-  * is-undirected-link?
-  * link-heading
-  * link-length
-  * link-with
-  * ln
   * max-n-of
-  * median
   * min-n-of
   * modes
-  * netlogo-applet?
   * netlogo-web? (new prim)
-  * netlogo-version
   * patch-at-heading-and-distance
   * patch-size
-  * pi
   * random-exponential
   * random-gamma
   * random-normal
   * random-poisson
   * random-pxcor
   * random-pycor
-  * remainder
   * replace-item
   * rgb
   * shapes
@@ -61,9 +32,6 @@ Stuff that's "High" and "Medium" priority is expected to be in Tortoise v1.0.
   * sort-by
   * sort-on
   * sprout-**breeds**
-  * standard-deviation
-  * startup
-  * tan
   * uphill
   * uphill4
   * with-max
@@ -73,26 +41,17 @@ Stuff that's "High" and "Medium" priority is expected to be in Tortoise v1.0.
 #### View-Centric (Priority: Medium)
 
   * clear-drawing
-  * clear-output
   * pen-erase
   * set-patch-size
-  * stamp
   * stamp-erase
 
 #### User I/O (Priority: Medium)
 
-  * output-show
-  * output-type
-  * output-write
-  * print
-  * show
-  * type
   * user-input
   * user-message
   * user-one-of
   * user-yes-or-no?
   * user-file
-  * write
 
 #### Sorcery (Priority: Low)
 
@@ -104,8 +63,8 @@ Stuff that's "High" and "Medium" priority is expected to be in Tortoise v1.0.
   * layout-tutte
   * new-seed
   * read-from-string
-  * run
-  * runresult
+  * run (does not yet support strings)
+  * runresult (does not yet support strings)
   * with-local-randomness
 
 #### Satanic (Priority: Lowest)
