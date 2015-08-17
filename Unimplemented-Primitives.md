@@ -1,80 +1,71 @@
-#### Essential (Priority: High)
+#### Nearer
 
   * approximate-hsb
   * approximate-rgb
   * at-points
+  * beep
   * **breeds**-at
+  * clear-drawing
   * date-and-time
   * diffuse4
   * downhill
   * downhill4
+  * export-all-plots
+  * export-output
+  * export-plot
+  * export-view
+  * export-world
   * extract-hsb
   * home
   * hsb
+  * import-world
   * in-cone
+  * inspect
+  * layout-circle
+  * layout-radial
+  * layout-tutte
   * max-n-of
   * min-n-of
   * modes
   * netlogo-web? (new prim)
+  * new-seed
   * patch-at-heading-and-distance
   * patch-size
+  * pen-erase
   * random-exponential
   * random-gamma
   * random-normal
   * random-poisson
   * random-pxcor
   * random-pycor
+  * read-from-string
   * replace-item
   * rgb
+  * run (does not yet support strings)
+  * runresult (does not yet support strings)
+  * set-patch-size
   * shapes
   * shuffle
   * sort-by
   * sort-on
+  * stamp-erase
   * uphill
   * uphill4
-  * with-max
-  * with-min
-  * wrap-color
-
-#### View-Centric (Priority: Medium)
-
-  * clear-drawing
-  * pen-erase
-  * set-patch-size
-  * stamp-erase
-
-#### User I/O (Priority: Medium)
-
   * user-input
   * user-message
   * user-one-of
   * user-yes-or-no?
   * user-file
-
-#### Sorcery (Priority: Low)
-
-  * export-world
-  * import-world
-  * inspect
-  * layout-circle
-  * layout-radial
-  * layout-tutte
-  * new-seed
-  * read-from-string
-  * run (does not yet support strings)
-  * runresult (does not yet support strings)
   * with-local-randomness
+  * with-max
+  * with-min
+  * wrap-color
 
-#### Satanic (Priority: Lowest)
+#### Distant
 
   * ask-concurrent
-  * beep
   * display
-  * export-all-plots
   * export-interface
-  * export-output
-  * export-plot
-  * export-view
   * file-at-end?
   * file-close
   * file-close-all
