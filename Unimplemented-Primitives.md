@@ -4,16 +4,6 @@
   * diffuse4
   * downhill
   * downhill4
-  * export-all-plots
-  * export-output
-  * export-plot
-  * export-view
-  * export-world
-  * import-world
-  * inspect
-  * layout-circle
-  * layout-radial
-  * layout-tutte
   * random-gamma
   * read-from-string
   * replace-item
@@ -26,7 +16,19 @@
   * user-input
   * user-one-of
   * user-yes-or-no?
-  * user-file
+
+#### Farther
+
+  * layout-circle
+  * layout-radial
+  * layout-tutte
+  * export-all-plots
+  * export-output
+  * export-plot
+  * export-view
+  * export-world
+  * import-world
+  * inspect
 
 #### Distant
 
@@ -86,6 +88,7 @@
   * set-current-directory
   * __set-line-thickness (should be removed from language, probably)
   * user-directory
+  * user-file
   * user-new-file
   * wait
   * without-interruption
