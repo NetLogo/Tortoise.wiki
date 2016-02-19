@@ -6,7 +6,6 @@
   * downhill4
   * random-gamma
   * read-from-string
-  * replace-item
   * run (does not yet support strings)
   * runresult (does not yet support strings)
   * sort-by
