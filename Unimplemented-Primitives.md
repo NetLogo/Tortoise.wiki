@@ -1,6 +1,5 @@
 #### Nearer
 
-  * at-points
   * diffuse4
   * downhill
   * downhill4
@@ -8,8 +7,6 @@
   * read-from-string
   * run (does not yet support strings)
   * runresult (does not yet support strings)
-  * sort-by
-  * sort-on
   * uphill
   * uphill4
   * user-input
