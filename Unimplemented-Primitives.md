@@ -3,6 +3,9 @@
   * diffuse4
   * downhill
   * downhill4
+  * layout-circle
+  * layout-radial
+  * layout-tutte
   * random-gamma
   * read-from-string
   * uphill
@@ -13,9 +16,6 @@
 
 #### Farther
 
-  * layout-circle
-  * layout-radial
-  * layout-tutte
   * export-all-plots
   * export-output
   * export-plot
