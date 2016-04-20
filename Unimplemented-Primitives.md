@@ -5,8 +5,6 @@
   * downhill4
   * random-gamma
   * read-from-string
-  * run (does not yet support strings)
-  * runresult (does not yet support strings)
   * uphill
   * uphill4
   * user-input
@@ -81,6 +79,8 @@
   * movie-start
   * movie-status
   * no-display
+  * run (does not yet support strings)
+  * runresult (does not yet support strings)
   * set-current-directory
   * __set-line-thickness (should be removed from language, probably)
   * user-directory
