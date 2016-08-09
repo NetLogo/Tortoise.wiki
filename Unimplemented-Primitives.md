@@ -12,7 +12,6 @@
   * uphill4
   * user-input
   * user-one-of
-  * user-yes-or-no?
 
 #### Farther
 
