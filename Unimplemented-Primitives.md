@@ -3,11 +3,18 @@
   * diffuse4
   * downhill
   * downhill4
+  * export-all-plots
+  * export-output
+  * export-plot
+  * export-view
+  * inspect
   * layout-circle
   * layout-radial
   * layout-tutte
   * random-gamma
   * read-from-string
+  * run (does not yet support strings)
+  * runresult (does not yet support strings)
   * uphill
   * uphill4
   * user-input
@@ -15,20 +22,21 @@
 
 #### Farther
 
-  * export-all-plots
-  * export-output
-  * export-plot
-  * export-view
+  * display
+  * export-interface
   * export-world
+  * import-drawing
+  * import-pcolors
+  * import-pcolors-rgb
   * import-world
-  * inspect
+  * no-display
+  * wait
+  * without-interruption
 
 #### Distant
 
   * ask-concurrent
   * beep
-  * display
-  * export-interface
   * file-at-end?
   * file-close
   * file-close-all
@@ -66,24 +74,8 @@
   * hubnet-send-message
   * hubnet-send-override
   * hubnet-send-watch
-  * hubnet-set-client-interface
-  * import-drawing
-  * import-pcolors
-  * import-pcolors-rgb
-  * movie-cancel
-  * movie-close
-  * movie-grab-interface
-  * movie-grab-view
-  * movie-set-frame-rate
-  * movie-start
-  * movie-status
-  * no-display
-  * run (does not yet support strings)
-  * runresult (does not yet support strings)
   * set-current-directory
   * __set-line-thickness (should be removed from language, probably)
   * user-directory
   * user-file
   * user-new-file
-  * wait
-  * without-interruption
