@@ -17,8 +17,7 @@
   * runresult (does not yet support strings)
   * uphill
   * uphill4
-  * user-input
-  * user-one-of
+  * user-input (can use JS `window.prompt`)
 
 #### Farther
 
@@ -30,6 +29,7 @@
   * import-pcolors-rgb
   * import-world
   * no-display
+  * user-one-of (does not have a JS equivalent)
   * wait
   * without-interruption
 
