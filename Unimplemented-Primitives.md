@@ -4,7 +4,6 @@
   * downhill
   * downhill4
   * export-all-plots
-  * export-output
   * export-plot
   * export-view
   * inspect
@@ -17,7 +16,6 @@
   * runresult (does not yet support strings)
   * uphill
   * uphill4
-  * user-input (can use JS `window.prompt`)
 
 #### Farther
 
