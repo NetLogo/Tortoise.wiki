@@ -1,21 +1,24 @@
-#### Nearer
+#### Coming Soon
 
-  * diffuse4
   * downhill
   * downhill4
-  * export-all-plots
-  * export-plot
-  * export-view
-  * inspect
   * layout-circle
   * layout-radial
   * layout-tutte
   * random-gamma
+  * uphill
+  * uphill4
+
+#### Nearer
+
+  * diffuse4
+  * export-all-plots
+  * export-plot
+  * export-view
+  * inspect
   * read-from-string
   * run (does not yet support strings)
   * runresult (does not yet support strings)
-  * uphill
-  * uphill4
 
 #### Farther
 
