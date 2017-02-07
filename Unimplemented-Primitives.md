@@ -1,14 +1,3 @@
-#### Coming Soon
-
-  * downhill
-  * downhill4
-  * layout-circle
-  * layout-radial
-  * layout-tutte
-  * random-gamma
-  * uphill
-  * uphill4
-
 #### Nearer
 
   * diffuse4
