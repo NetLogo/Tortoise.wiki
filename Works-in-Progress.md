@@ -26,6 +26,7 @@
    * Implement it
    * Document the API
    * Ship it
+   * Obsoletes NetLogo/Tortoise#101
 
 ### Error message parity
 
@@ -41,6 +42,18 @@
    * This is tedious
    * This is also likely to lead to a substantial slowdown on NetLogo Web, since it will introduce runtime error-checking
    * My strategy for doing this initially is not necessarily a winning one.  I wanted to centralize error-reporting in one place, but some primitives do error-reporting while in the midst of running a lambda, which makes it trickier.  There’s still hope for that approach, though; the lambda could instead lead to returning a value that indicates an error, and the middle layer could then read that value and figure out if it needs to generate an error.  Does this have an unpleasant effect on stacktraces, though?
+   * NetLogo/Tortoise#184
+
+### Recompiling should not clear the world
+
+ * Owner: ???
+ * Type: Bugfix
+ * Size: Small-Medium
+ * Priority: Low-Medium
+ * Work in progress: None
+ * Unresolved issues:
+   * It would be nice if we didn't blow away world states on recompile.
+   * NetLogo/Galapagos#327
 
 ### Basic extension for HTTP POST/GET
 
@@ -133,6 +146,7 @@
    * Commits need cleanup
    * Status check
    * Solve the actual problem
+   * NetLogo/Tortoise#122
 
 ### Inspection window
 
