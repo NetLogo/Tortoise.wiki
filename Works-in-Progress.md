@@ -54,6 +54,16 @@
  * Notes:
    * Doesn’t have to be anything complicated
 
+### Galapagos should allow display of newly-uploaded model, even when code doesn't compile
+
+ * Owner: ???
+ * Type: Feature
+ * Size: Small-Medium
+ * Priority: Low-Medium
+ * Work in progress: None
+ * Unresolved issues:
+   * It doesn’t do this, and it should.
+
 ### “Disappearing bar in bar plot” bug
 
  * Owner: ???
