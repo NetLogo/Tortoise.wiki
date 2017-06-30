@@ -1,0 +1,185 @@
+# Unclaimed
+
+### Scala 2.12/Play 2.6 upgrade
+
+ * Owner: ???
+ * Type: Infrastructure
+ * Size: Medium-Large
+ * Priority: Medium-High
+ * Work in progress:
+   * Tortoise: master
+   * Galapagos: wip-play-2.6
+   * Play-Scraper: master
+ * Unresolved issues:
+   * Play-Scraper must learn how to scrape Play 2.6 applications, or something must replace it
+
+### General extension support
+
+ * Owner: ???
+ * Type: Feature
+ * Size: Medium
+ * Priority: Medium
+ * Work in progress:
+   * Tortoise: wip-ext-def
+ * Unresolved issues:
+   * Figure out how to we should extensions from URLs
+   * Implement it
+   * Document the API
+   * Ship it
+
+### Error message parity
+
+ * Owner: ???
+ * Type: Feature
+ * Size: Medium-Large
+ * Priority: Low-Medium
+ * Work in progress:
+   * Tortoise: wip-middle-layer
+ * Unresolved issues:
+   * Full implementation of error messages
+ * Notes:
+   * This is tedious
+   * This is also likely to lead to a substantial slowdown on NetLogo Web, since it will introduce runtime error-checking
+   * My strategy for doing this initially is not necessarily a winning one.  I wanted to centralize error-reporting in one place, but some primitives do error-reporting while in the midst of running a lambda, which makes it trickier.  There’s still hope for that approach, though; the lambda could instead lead to returning a value that indicates an error, and the middle layer could then read that value and figure out if it needs to generate an error.  Does this have an unpleasant effect on stacktraces, though?
+
+### Basic extension for HTTP POST/GET
+
+ * Owner: ???
+ * Type: Extension
+ * Size: Small-Medium
+ * Priority: Low-Medium
+ * Work in progress: None
+ * Unresolved issues:
+   * It doesn’t exist.  It should.
+ * Notes:
+   * Doesn’t have to be anything complicated
+
+### “Disappearing bar in bar plot” bug
+
+ * Owner: ???
+ * Type: Bug
+ * Size: Small
+ * Priority: Low-Medium
+ * Work in progress: None
+ * Unresolved issues:
+   * See issue NetLogo/Galapagos#371
+ * Notes:
+   * http://api.highcharts.com/highcharts/chart.spacingBottom
+   * http://api.highcharts.com/highcharts/labels
+   * http://stackoverflow.com/questions/39554995/highchart-redraw-is-throwing-error-uncaught-typeerror-cannot-read-property-len
+   * https://www.google.com/search?q=highcharts+column+misaligned
+   * It's not making enough space for all of the bars.  If I set the width back by 1, the sixth bar appears.  Weird.  Why?  Something to do with the pen interval...?  Why are they in such weird positions relative to their X values...?
+
+### Model name should be passed to compiler
+
+ * Owner: ???
+ * Type: Sub-feature
+ * Size: Small
+ * Priority: Low
+ * Work in progress: None
+ * Unresolved issues
+   * The compiler doesn’t currently take this information in, and Galapagos only kind of has it.  It’s needed for printing out into the `export-world` results
+
+### Implement `import-drawing`
+
+ * Owner: ???
+ * Type: Feature
+ * Size: Small
+ * Priority: Low
+ * Work in progress:
+   * Tortoise: wip-import-drawing
+ * Unresolved issues:
+   * Galapagos needs to do the actual work of importing the drawing
+ * Notes:
+   * Unlike other `import-*` prims, I think it’s fine for us to do this asynchronously, since it doesn't affect model state.  Might need to use Promises or something in order to make sure that no other drawing actions happen before the image is loaded into the Drawing Layer.
+
+# Needs Cleanup from Jason
+
+### Interface editor
+
+ * Owner: ???
+ * Type: Feature
+ * Size: Medium-Large
+ * Priority: Medium
+ * Work in progress:
+   * Galapagos: wip-interface-editor, wip-interface-editor-chooser
+ * Unresolved issues:
+   * It got broken by somewhat recent (i.e. between summer of 2016 and summer of 2017) changes to the UI code
+   * Status check
+   * Plots (which I was going to punt on)
+ * Notes:
+   * `wip-interface-editor-chooser` depends on getting an implementation of `read-from-string`, which depends on The Great Yak Shave of 2016 branch
+
+### `run`/`run-result` on string, and `read-from-string`
+
+ * Owner: ???
+ * Type: Feature
+ * Size: Medium-Large
+ * Priority: Low-Medium
+ * Work in progress:
+   * Tortoise: wip-eval, wip-rfs, wip-rfs-extended, wip-great-yak-shave-of-2016
+   * Galapagos: wip-eval
+ * Unresolved issues:
+   * Commits need cleanup
+   * Status check
+   * Solve the actual problem
+
+### Inspection window
+
+ * Owner: ???
+ * Type: Feature
+ * Size: Medium
+ * Priority: Low-Medium
+ * Work in progress:
+   * Tortoise: wip-inspect
+   * Galapagos: wip-inspection-window
+ * Unresolved issues:
+   * Commits need major cleanup
+   * Status check
+   * Make it track the agent as it moves
+   * Solve the actual problem
+
+# Claimed
+
+### Matrix extension
+
+ * Owner: Jason
+ * Type: Extension
+ * Size: Medium
+ * Priority: Low
+ * Work in progress:
+   * Tortoise: wip-matrix
+ * Unresolved issues:
+   * Address TODO items
+   * Don’t drop the library into version control
+   * The prims needs to be tested and then bugfixed
+   * Any missing prims must be implemented
+
+### `import-world`/`export-world`
+
+ * Owner: Camden (implementer)/Jason (advisor)
+ * Type: Feature
+ * Size: Medium-Large
+ * Priority: Low-Medium
+ * Work in progress:
+   * Tortoise: wip-importworld
+   * CamdenClark/Tortoise: wip-importworld
+ * Unresolved issues:
+   * `export-world` needs to be completed
+   * Pretty sure that `importPen` isn't going to be doing the right thing for importing multi-mode/multi-color pens.  When it iterates over the points, it only gives `ops` the X and Y.  We need a better way of batch-importing points to `ops`.  It's also probably not blowing away old points (@_ops.reset())
+   * We should be testing plotting importing
+   * We should be testing more models in general
+   * Extensions aren’t being imported or exported, but we can punt on that for v1.0
+
+### Baby BehaviorSpace
+
+ * Owner: Jason
+ * Type: Feature
+ * Size: Small-Medium
+ * Priority: Medium
+ * Work in progress:
+  * Galapagos: wip-bbs
+ * Unresolved issues:
+    * Clean up commits
+    * Test it?
+    * Document it
