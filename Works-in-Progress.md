@@ -120,6 +120,17 @@
  * Notes:
    * Unlike other `import-*` prims, I think it’s fine for us to do this asynchronously, since it doesn't affect model state.  Might need to use Promises or something in order to make sure that no other drawing actions happen before the image is loaded into the Drawing Layer.
 
+### Use NLW in prominent CCL locations
+
+ * Owner: ???
+ * Type: Feature
+ * Size: Small-Medium
+ * Priority: Low-Medium
+ * Work in progress: None
+ * Unresolved issues:
+   * Have the site for Uri's book use NLW
+   * Have Community Models page use NLW
+
 # Needs Cleanup from Jason
 
 ### Interface editor
