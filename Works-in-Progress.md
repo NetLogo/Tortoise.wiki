@@ -136,6 +136,30 @@
    * Plots (which I was going to punt on)
  * Notes:
    * `wip-interface-editor-chooser` depends on getting an implementation of `read-from-string`, which depends on The Great Yak Shave of 2016 branch
+   * 
+     * Needs “move”
+     * Needs “resize”
+     * Needs “add widget”
+     * Needs auto-resize/reflow on editing
+     * Deleting widgets that add globals (i.e. Slider, Switch, Input, Chooser) needs to cause a recompile
+     * Deleting a plot should affect what plotting commands the engine is running
+     * Widget “edit” windows should be resizable
+     * I think "edit" windows will need to be truly modal, or else we can have people clicking buttons/running Command Center code that will be causing problems like doing `resize-world` while I have the View’s “edit” form open
+     * Add support for editing Choosers
+       * Get `read-from-string` working, so it can be used on the values here
+       * Stop streating newline as the line separator
+       * Make sure that strings are quoted as necessary
+       * Validate the “choices”
+       * `ContainerBase` should have a `name` parameter and an `extraAttrs` that it sets onto the CodeMirror editor
+     * Fix `freshenUpWidgets`
+       * widgets.coffee: freshenUpWidgets
+         * Should be setting some flags for the sorts of recompiles happening. Only recompiles that change widgets need to reload the interface.
+         * I feel like blowing away the whole widget controller everytime a change is made there is kind of silly. It would make more sense just to be able to recompile only one widget, and to then replace that widget.
+       * session-lite: Call to freshenUpWidgets
+         * This is probably abhorrent.
+         * This works, but I think it's essentially a house of cards, just waiting for a slight breeze to knock it over
+       * I think the smart thing here is to get the editing of all widgets finished, and then come back to rethinking this
+     * Bug: Merely open the “edit” window a Slider or Button (but not all widgets will cause this) and, without making any changes, click “OK”.  Then, export the model and try to open it in desktop.  Failure!  Somehow, the widget editor is messing up the file format.
 
 ### `run`/`run-result` on string, and `read-from-string`
 
