@@ -81,7 +81,7 @@
  * Unresolved issues:
    * It doesn’t do this, and it should.
 
-### “Disappearing bar in bar plot” bug
+### “Missing bar in bar plot” bug
 
  * Owner: ???
  * Type: Bug
@@ -96,6 +96,16 @@
    * http://stackoverflow.com/questions/39554995/highchart-redraw-is-throwing-error-uncaught-typeerror-cannot-read-property-len
    * https://www.google.com/search?q=highcharts+column+misaligned
    * It's not making enough space for all of the bars.  If I set the width back by 1, the sixth bar appears.  Weird.  Why?  Something to do with the pen interval...?  Why are they in such weird positions relative to their X values...?
+
+### Twice the export, infinitely as much pain
+
+ * Owner: ???
+ * Type: Bug
+ * Size: Small-Medium
+ * Priority: Very low
+ * Work in progress: None
+ * Unresolved issues:
+   * Clicking “Export: HTML” in an already-exported-once-to-HTML NLW model gives an error
 
 ### Model name should be passed to compiler
 
@@ -123,7 +133,7 @@
 ### Use NLW in prominent CCL locations
 
  * Owner: ???
- * Type: Feature
+ * Type: Meta
  * Size: Small-Medium
  * Priority: Low-Medium
  * Work in progress: None
