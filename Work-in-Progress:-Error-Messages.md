@@ -2,7 +2,7 @@
 
 ## Conceptual Stuff
 
-# This text is referring to the `wip-middle-layer` branch!
+# This whole page is referring to the `wip-middle-layer` branch!
 
 Even if it has to find the error partway through the prim for some reason (e.g. `with` running a lambda and failing when the lambda doesn't return a boolean), the prim can return a garbage value that indicates an error, and the middle layer can handle the error there.
 
