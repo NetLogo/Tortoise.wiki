@@ -219,8 +219,27 @@
  * Unresolved issues:
    * Commits need major cleanup
    * Status check
-   * Make it track the agent as it moves
-   * Solve the actual problem
+   * Primary task: Actually Inspection Window functionality
+     * Make it track the agent as it moves
+     * View and variables need to update in realtime (e.g. when "watch-me" is clicked, or simulation running, or `clear-all`) (maybe use a “subcription” system?)
+       * But isn’t the inspection window's focal point going to get totally messed up whenever `follow` is used?
+     * The agent-specific view
+       * Support wrapping (but this should happen automatically, when we get “following” working)
+       * Should’t dim when `watch` (et. al) are used
+       * Test case: `setup inspect patch 0 0`
+     * Add right-click to ride/follow
+   * Still need to solve UX problem with inspection windows opening up that are too tall for the space they're in
+     * I'm feeling like viewport size should not shrink, except on loading a new model, and dialog size should be taken into account for viewport height
+   * Refactor: Clean up all of the cruft (e.g. `oncomplete`, inline styles)
+   * Low priority feature: Add "right-click in mini-View" capability
+   * Go to 'SimplePrims.scala' and implement `stop-inspecting` and `stop-inspecting-dead-agents`
+   * Add this to 'link.coffee', and then make it work in Galapagos:
+     ```
+     # () => Unit
+     watchMe: ->
+       @world.observer.watch(this)
+       return
+     ```
 
 # Claimed
 
