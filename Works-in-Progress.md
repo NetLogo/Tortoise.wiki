@@ -12,6 +12,9 @@
    * Play-Scraper: master
  * Unresolved issues:
    * Play-Scraper must learn how to scrape Play 2.6 applications, or something must replace it
+ * Notes
+   * [Play's new Assets code](https://github.com/playframework/playframework/blob/master/framework/src/play/src/main/scala/play/api/controllers/Assets.scala) that must be comprehended by Play-Scraper
+   * [The Play-Scraper code](https://github.com/NetLogo/Play-Scraper/blob/master/play-scrape-server/src/main/scala/StartServer.scala#L38-L51) that's doing the wrong thing
 
 ### General extension support
 
