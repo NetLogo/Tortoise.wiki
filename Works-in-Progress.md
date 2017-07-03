@@ -150,6 +150,7 @@
    * Commits need cleanup
    * Status check
    * Solve the actual problem
+   * Once this is done, we can use `CompilerUtilities.isReporter` (or whatever its new NLW equivalent is) and call that from `run` in `console.coffee` in Galapagos.  Before we even get to the part where we're checking for the agent-type, we need to do the prepend of "show " for reporters.
    * NetLogo/Tortoise#122
 
 ### Inspection window
