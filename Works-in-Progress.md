@@ -150,6 +150,15 @@
    * Commits need cleanup
    * Status check
    * Solve the actual problem
+     * Split the JS and JVM builds in separate modules and cleanup `CommonSettings` in `build.sbt`
+       * New module layout
+         * Compiler
+           * JVM compiler is used to generate the ScalaJS compiler
+         * Engine
+           * Combination of the ScalaJS fragments of engine code, plus the primary engine code (which is written in CoffeeScript)
+         * NetLogo Web
+           * Combination of the Compiler and the Engine
+      * After that, a pass of cleaning up needs to be done to improve how we’re getting things from the JS compiler.  `StandardLiteralParser` should probably get shimmed into NLW.
    * Once this is done, we can use `CompilerUtilities.isReporter` (or whatever its new NLW equivalent is) and call that from `run` in `console.coffee` in Galapagos.  Before we even get to the part where we're checking for the agent-type, we need to do the prepend of "show " for reporters.
    * NetLogo/Tortoise#122
 
