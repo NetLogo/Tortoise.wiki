@@ -1,20 +1,5 @@
 # Unclaimed
 
-### General extension support
-
- * Owner: ???
- * Type: Feature
- * Size: Medium
- * Priority: Medium
- * Work in progress:
-   * Tortoise: wip-ext-def
- * Unresolved issues:
-   * Figure out how to we should extensions from URLs
-   * Implement it
-   * Document the API
-   * Ship it
-   * Obsoletes NetLogo/Tortoise#101
-
 ### Error message parity
 
  * Owner: ???
@@ -42,28 +27,6 @@
  * Unresolved issues:
    * It would be nice if we didn't blow away world states on recompile.
    * NetLogo/Galapagos#327
-
-### Basic extension for HTTP POST/GET
-
- * Owner: ???
- * Type: Extension
- * Size: Small-Medium
- * Priority: Low-Medium
- * Work in progress: None
- * Unresolved issues:
-   * It doesn’t exist.  It should.
- * Notes:
-   * Doesn’t have to be anything complicated
-
-### Galapagos should allow display of newly-uploaded model, even when code doesn't compile
-
- * Owner: ???
- * Type: Feature
- * Size: Small-Medium
- * Priority: Low-Medium
- * Work in progress: None
- * Unresolved issues:
-   * It doesn’t do this, and it should.
 
 ### “Missing bar in bar plot” bug
 
@@ -242,6 +205,43 @@
  * Notes
    * [Play's new Assets code](https://github.com/playframework/playframework/blob/master/framework/src/play/src/main/scala/play/api/controllers/Assets.scala) that must be comprehended by Play-Scraper
    * [The Play-Scraper code](https://github.com/NetLogo/Play-Scraper/blob/master/play-scrape-server/src/main/scala/StartServer.scala#L38-L51) that's doing the wrong thing
+
+### General extension support
+
+ * Owner: Jeremy
+ * Type: Feature
+ * Size: Medium
+ * Priority: Medium
+ * Work in progress:
+   * Tortoise: wip-ext-def
+ * Unresolved issues:
+   * Figure out how to we should extensions from URLs
+   * Implement it
+   * Document the API
+   * Ship it
+   * Obsoletes NetLogo/Tortoise#101
+
+### Basic extension for HTTP POST/GET
+
+ * Owner: Jeremy
+ * Type: Extension
+ * Size: Small-Medium
+ * Priority: Low-Medium
+ * Work in progress: None
+ * Unresolved issues:
+   * It doesn’t exist.  It should.
+ * Notes:
+   * Doesn’t have to be anything complicated
+
+### Galapagos should allow display of newly-uploaded model, even when code doesn't compile
+
+ * Owner: Jeremy
+ * Type: Feature
+ * Size: Small-Medium
+ * Priority: Low-Medium
+ * Work in progress: None
+ * Unresolved issues:
+   * It doesn’t do this, and it should.
 
 ### Matrix extension
 
