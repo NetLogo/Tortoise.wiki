@@ -3,7 +3,6 @@
   * diffuse4
   * export-all-plots
   * export-plot
-  * export-view
   * inspect
   * read-from-string
   * run (does not yet support strings)
