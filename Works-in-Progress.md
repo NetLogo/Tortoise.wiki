@@ -64,19 +64,6 @@
  * Unresolved issues
    * The compiler doesn’t currently take this information in, and Galapagos only kind of has it.  It’s needed for printing out into the `export-world` results
 
-### Implement `import-drawing`
-
- * Owner: ???
- * Type: Feature
- * Size: Small
- * Priority: Low
- * Work in progress:
-   * Tortoise: wip-import-drawing
- * Unresolved issues:
-   * Galapagos needs to do the actual work of importing the drawing
- * Notes:
-   * Unlike other `import-*` prims, I think it’s fine for us to do this asynchronously, since it doesn't affect model state.  Might need to use Promises or something in order to make sure that no other drawing actions happen before the image is loaded into the Drawing Layer.
-
 ### Use NLW in prominent CCL locations
 
  * Owner: ???
