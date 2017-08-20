@@ -9,7 +9,7 @@
   * beep
     * **Jason’s input**: I mean... this wouldn’t be hard to implement, but why would we, when there’s so much other stuff to do?  What a bizarre and useless primitive....
   * \__set-line-thickness
-    * **Jason’s input**: Another pretty pointless primitive.  Don’t bother.  Even Uri and the people on the NetLogo development team are largely unaware that it exists.
+    * **Jason’s input**: Another pretty pointless primitive.  Don’t bother.  Even Uri and the people on the NetLogo development team were surprised to learn that it existed
 
 ### Exporting
 
