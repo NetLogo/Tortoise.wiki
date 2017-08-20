@@ -1,6 +1,6 @@
 #### Assorted
 
-  * diffuse4 (rarely ever used)
+  * diffuse4
     * **Jason’s input**: Shouldn’t be too tough; it’s just a simplification of `diffuse`, but there’s no real rush, since almost no models use it.
   * inspect
     * **Jason’s input**: Work is already in progress on this on Tortoise’s `wip-inspect` and Galapagos’ `wip-inspection-window` branches.  Mostly, it’s just UI stuff that needs to be implemented in Galapagos, at this point.
