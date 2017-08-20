@@ -8,7 +8,7 @@
     * **Jason’s input**: I took a shot at this.  It didn’t go well.  There’s no real easy way to write a DOM element to an image.  There are libraries to do it, but, in my experience (as of August 2017), they’re pretty janky.  I managed to use a popular library—maybe even two?  I’ve forgotten...—to try and export interfaces.  It succeeded.  With the exception that things didn’t look right.  Namely, sliders’ labels were shifted down, such that half or more of each letter was cut off.  This rendered those labels mostly illegible.  And, since I’ve got to assume that the whole reason you want to see the interface, rather than just using `export-view`, is because you want to see what all of the widgets are set to, that sort of bug largely negates the purpose of the primitive.  Maybe the technology for this will get better with time.  Or maybe people will become comfortable with just using their computer’s “Print Screen” button. `¯\_(ツ)_/¯`
   * beep
     * **Jason’s input**: I mean... this wouldn’t be hard to implement, but why would we, when there’s so much other stuff to do?  What a bizarre and useless primitive....
-  * \__set-line-thickness (should be removed from language, probably)
+  * \__set-line-thickness
     * **Jason’s input**: Another pretty pointless primitive.  Don’t bother.  Even Uri and the people on the NetLogo development team are largely unaware that it exists.
 
 ### Exporting
