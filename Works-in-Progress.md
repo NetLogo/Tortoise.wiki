@@ -204,30 +204,6 @@
  * Notes:
    * Doesn’t have to be anything complicated
 
-### Galapagos should allow display of newly-uploaded model, even when code doesn't compile
-
- * Owner: Jeremy
- * Type: Feature
- * Size: Small-Medium
- * Priority: Low-Medium
- * Work in progress: None
- * Unresolved issues:
-   * It doesn’t do this, and it should.
-
-### Matrix extension
-
- * Owner: Jason
- * Type: Extension
- * Size: Medium
- * Priority: Low
- * Work in progress:
-   * Tortoise: wip-matrix
- * Unresolved issues:
-   * Address TODO items
-   * Don’t drop the library into version control
-   * The prims needs to be tested and then bugfixed
-   * Any missing prims must be implemented
-
 ### `import-world`/`export-world`
 
  * Owner: Camden (implementer)/Jason (advisor)
