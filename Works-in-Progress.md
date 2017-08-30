@@ -102,7 +102,7 @@
      * I think "edit" windows will need to be truly modal, or else we can have people clicking buttons/running Command Center code that will be causing problems like doing `resize-world` while I have the View’s “edit” form open
      * Add support for editing Choosers
        * Get `read-from-string` working, so it can be used on the values here
-       * Stop streating newline as the line separator
+       * Stop treating newline as the line separator
        * Make sure that strings are quoted as necessary
        * Validate the “choices”
        * `ContainerBase` should have a `name` parameter and an `extraAttrs` that it sets onto the CodeMirror editor
