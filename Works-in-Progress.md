@@ -192,18 +192,6 @@
    * Ship it
    * Obsoletes NetLogo/Tortoise#101
 
-### Basic extension for HTTP POST/GET
-
- * Owner: Jeremy
- * Type: Extension
- * Size: Small-Medium
- * Priority: Low-Medium
- * Work in progress: None
- * Unresolved issues:
-   * It doesn’t exist.  It should.
- * Notes:
-   * Doesn’t have to be anything complicated
-
 ### `import-world`/`export-world`
 
  * Owner: Camden (implementer)/Jason (advisor)
