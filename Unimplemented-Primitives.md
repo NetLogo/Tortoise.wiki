@@ -1,4 +1,4 @@
-#### Assorted
+### Assorted
 
   * diffuse4
     * **Jason’s input**: Shouldn’t be too tough; it’s just a simplification of `diffuse`, but there’s no real rush, since almost no models use it.
@@ -20,16 +20,6 @@
     * export-all-plots
     * export-plot
     * export-world
-
-### Compiler-Leveraging
-
-  * **Difficulty**: Medium
-  * **Description**: `run` and `runresult` currently work only for tasks, not strings.  `read-from-string` doesn’t work.  On `wip-importworld`, in `workspace.coffee` there is a makeshift `read-from-string` implementation, but it would be best for all three of these to piggyback off of the code that is built in the NetLogo compiler that already knows how to do these `String -> StringOfJavaScript` conversions, so as to avoid the needless introduction of bugs.
-  * **Jason’s Suggested Solution**: Someone should finish up `wip-rfs`/`wip-rfs-extended`/`wip-great-yak-shave-of-2016` ([link](https://github.com/NetLogo/Tortoise/wiki/Works-in-Progress#runrun-result-on-string-and-read-from-string))
-  * **Prims**:
-    * read-from-string
-    * run (does not yet support strings)
-    * runresult (does not yet support strings)
 
 ### HubNet
 
