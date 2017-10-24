@@ -7,7 +7,7 @@
  * Size: Medium-Large
  * Priority: Low-Medium
  * Work in progress:
-   * Tortoise: wip-middle-layer
+   * Tortoise: wip-middle-layer, wip-prims (I don't remember what the story is with this branch)
  * Unresolved issues:
    * Full implementation of error messages
  * Notes:
