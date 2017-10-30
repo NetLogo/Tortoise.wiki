@@ -28,22 +28,6 @@
    * It would be nice if we didn't blow away world states on recompile.
    * NetLogo/Galapagos#327
 
-### “Missing bar in bar plot” bug
-
- * Owner: ???
- * Type: Bug
- * Size: Small
- * Priority: Low-Medium
- * Work in progress: None
- * Unresolved issues:
-   * See issue NetLogo/Galapagos#371
- * Notes:
-   * http://api.highcharts.com/highcharts/chart.spacingBottom
-   * http://api.highcharts.com/highcharts/labels
-   * http://stackoverflow.com/questions/39554995/highchart-redraw-is-throwing-error-uncaught-typeerror-cannot-read-property-len
-   * https://www.google.com/search?q=highcharts+column+misaligned
-   * It's not making enough space for all of the bars.  If I set the width back by 1, the sixth bar appears.  Weird.  Why?  Something to do with the pen interval...?  Why are they in such weird positions relative to their X values...?
-
 ### Model name should be passed to compiler
 
  * Owner: ???
