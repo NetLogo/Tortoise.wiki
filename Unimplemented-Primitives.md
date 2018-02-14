@@ -7,16 +7,6 @@
   * \__set-line-thickness
     * **Jason’s input**: Another pretty pointless primitive.  Don’t bother.  Even Uri and the people on the NetLogo development team were surprised to learn that it existed
 
-### Exporting
-
-  * **Difficulty**: Medium-Hard
-  * **Description**: `export-world` exports the state of the world.  Big task.  Already in progress on the `wip-importworld` branch, and, more fully, on the same branch in CamdenClark’s fork of Tortoise.  `export-plot` and `export-all-plots` are basically just subsets of the `export-world` functionality, and they are also being implemented in CamdenClark’s fork.
-  * **Jason’s Suggested Solution**: Wait for Camden and Jason to finish up their work on these things, which are already mostly done.
-  * **Prims**:
-    * export-all-plots
-    * export-plot
-    * export-world
-
 ### HubNet
 
   * **Difficulty**: Hard
@@ -53,10 +43,10 @@
   * **Description**: The `import-*` prims do file reads sychronously, so this is a problem if we want to import in the middle of a procedure and then, within that procedure do something with the result of the import.  Since I/O happens asynchronously in JavaScript, those results won’t be there.  `import-drawing` might seem relatively harmless—can’t really do much with the drawing layer from code, but it (and the others) has the problem of where to get the file from, since JavaScript won’t let us read arbitrary filepaths automatically.  The user has to manually select the file from a file dialog, or HTTP needs to be used (changing the semantics of the prim, and once again introducing some asynchrony).  Moving on to the others, `no-display` only makes sense in the presence of `display`, while `display` and `wait` both require that we stop execution in the engine in order to “come up for air” and let the UI do stuff.  We can pass in UI callbacks, but they don’t really matter, because the UI won’t *actually* update until there’s no JavaScript running (after the end of the procedure).  The problem with `user-one-of` is that it is synchronous and stores its value into a variable, which is then likely used later on in the same procedure.  There are several built-in synchronous dialogs in JavaScript (which we use for other `user-*` prims), but not one for this use case.  We could build our own dialog, but only natively-implemented ones can be synchronous.
   * **Jason’s Suggested Solution**: We explored the idea of running the engine inside of a Web Worker, so we could allow the UI to “breathe” freely, and also simulate blocking threads when needed.  This didn’t work out.  The engine, when run inside of a Web Worker, was massively slower than when it ran in the UI thread (check out some single-worker benchmarks to see for yourself).  As a result, it seems that Web Workers aren’t the solution.  The only other reasonable solution that comes to mind to me to try using ES6 generators.  It might be a bit yucky, but I expect that all of these prims would be expressible in terms of generators in some non-terrifying way.
   * **Prims**:
-    * import-drawing
+    * import-drawing (implemented)
     * import-pcolors
     * import-pcolors-rgb
-    * import-world
+    * import-world (implemented)
     * display
     * no-display
     * wait
