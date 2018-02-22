@@ -20,7 +20,7 @@ For reference, a few example optimizations that have been done already and can b
 
 ## Optimizations
 
-* means already implemented.
+`*` means already implemented.
 
 - AnyOther*
 - AnyOtherWith
