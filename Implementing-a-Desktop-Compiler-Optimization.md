@@ -15,6 +15,7 @@ We assume we want to implement the "AnyWith1" optimization in this process, as a
   - Example: The `_anywith` class in `_anywith.scala`.  But make sure to look at the version from `headless` and not `netlogo-gui`.  
 - In Tortoise, add the matching prim in `Prims.scala`.
   - This is where the compiled prim is translated into the CoffeeScript code that will actually be run by the engine.
+  - After added the prim, you should re-run your quick `Tortoise.txt` test and confirm it fails - the optimization is seen, but you haven't implemented the functionality yet so it breaks.  If the test passes, something may not be right. 
 - In Tortoise, add the optimized code in the appropriate place in the engine, depending on the prim and optimization.
   - For `_anywith`, this applies to agent sets, so we'd look to an agent set class to implement it.  
 - Run tests, work on it until it passes.
