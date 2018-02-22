@@ -4,6 +4,8 @@ For reference, a few example optimizations that have been done already and can b
 
 ## Process
 
+We assume we want to implement the "AnyWith1" optimization in this process, as an example.
+
 - Make sure to understand what you're testing in NetLogo code.  A lot of these optimizations take combinations of primitives that can be more efficient when they're processed together.  
   - Like `any? turtles with [ color = red ]` would normally run `turtles with [ color = red ]` creating an agent set of red turtles followed by an `any?` check on that result, but they can be combined to save some time by reporting `true` when the first turtle `with` the condition is found.
 - Create a simple language test for it in `Tortoise.txt` in Tortoise so you can quickly test it using `netLogoWeb/testOnly *Commands -- -z Tortoise` using the `sbt` console.
