@@ -17,6 +17,7 @@ For reference, a few example optimizations that have been done already and can b
   - For `_anywith`, this applies to agent sets, so we'd look to an agent set class to implement it.  
 - Run tests, work on it until it passes.
 - Run a broader set of tests (`netLogoWeb/test:fast` and `netLogoWeb/test *Reporters` are good ones), make sure they all still pass.  
+- Publish the Tortoise artifacts locally and use them in Galapagos to test a model using the now optimized primitives.  You should be able to use a web developer console to actually step through your optimized code.  
 
 ## Optimizations
 
