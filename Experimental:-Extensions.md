@@ -9,8 +9,8 @@ type PrimDef =
   {
     name: string (name in NetLogo)
   , actionName: string (name of property in the `prims` field of the object exported by the extension in JavaScript)
-  , argTypes: array[NLType | { type: NLType, isRepeatable: boolean (default: false) }] (default: [])
-  , returnType: NLType (default: "unit")
+  , argTypes: array[ArgType | { type: ArgType, isRepeatable: boolean (default: false) }] (default: [])
+  , returnType: ArgType (default: "unit")
   , isInfix: boolean (default: false)
   , precedenceOffset: number (default: 0)
   }
