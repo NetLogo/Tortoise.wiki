@@ -1,5 +1,7 @@
 We have an existing ticket to [implement the desktop compiler's optimizations in Tortoise](https://github.com/NetLogo/Tortoise/issues/176).  This is a brief overview on the process to follow to implement one of them.  
 
+You may wish to start by reading up on how the [NetLogo desktop compiler architecture](https://github.com/NetLogo/NetLogo/wiki/Compiler-architecture), paying particular attention to the optimization steps.    
+
 For reference, a few example optimizations that have been done already and can be used as reference include "Nsums", "Nsums4", and "OtherWith".  
 
 ## Info
