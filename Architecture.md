@@ -1,3 +1,14 @@
+- The **NetLogo** project contains a `Parser` for parsing NetLogo code into a syntax tree. 
+  - This parser code is almost entirely written in Scala.
+  - It publishes the project code to Javascript using Scala.js to create the `ParserJS` artifact.
+  - This setup allows NetLogo desktop and NetLogo Web to share common parsing code.  
+- The **Tortoise** project takes a dependency on the `ParserJS` artifact, which is used by the `compiler` to transform NetLogo code into a syntax tree, and then into Javascript.  The `compiler` is published to a JVM version for running tests and a JS for testing and also for use by `Galapagos`.
+  - Most of this code is written in Scala, with some small bits in Javascript when necessary.  But it is important to remember that the compiler is translating code into Javascript. 
+- **Tortoise** also contains an `engine` that duplicates the NetLogo runtime environment.
+  - This is the code that actually runs when a statement or command is executed in order to update the model state.  
+  - This code is almost entirely CoffeeScript, with some regular Javascript thrown in (as that is the final output language).  
+- **Galapagos** then uses the **Tortoise** `compiler` to compile code and create the initial model widgets and view.  Then it uses the **Tortoise** `engine` to run the code, taking the engine updates and transforming those into the view (widget updates, plot updates, turtles in the world, etc).  
+
 ## Compilation target
 
 The output of the compiler is JavaScript code.
@@ -6,13 +17,11 @@ We aim to generate JavaScript code that will run in modern browsers. For testing
 
 ## Compilation environment
 
-The Tortoise compiler is written in Scala 2.12 and reuses the early phases of the existing NetLogo compiler. 
-
-Since the compiler only runs on the JVM, compilation can't happen in the browser. It must happen ahead of time, or if the on-the-fly compilation is needed, it must happen server-side. (In the long run, it might become possible to compile Scala to JavaScript, in which case compilation could happen in the browser again. And/or, we might also eventually build a desktop app that bundles a JavaScript-based client with a JVM-based “server” that actually runs locally behind the scenes.)
+The Tortoise compiler is written in Scala 2.12 and reuses the early phases (`parserJS`) of the existing NetLogo compiler. 
 
 ## JS Compilation
 
-The Tortoise compiler is cross-compiled into [Scala.js](http://www.scala-js.org/) for in-browser use. We build both a JVM and a Scala.js artifact because we want to be able to use JVM in Galapagos server, as well as being able to have in-browser compilation in static Galapagos. A few quick notes about cross-building in Scala.js
+The Tortoise compiler is cross-compiled into [Scala.js](http://www.scala-js.org/) for in-browser use. We build both a JVM and a Scala.js artifact because we want to be able to use JVM in Galapagos server and for testing, as well as being able to have in-browser compilation in static Galapagos. A few quick notes about cross-building in Scala.js
 
 ### Classes have two implementations
 
