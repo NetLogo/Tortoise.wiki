@@ -19,5 +19,7 @@ Here are some examples (assuming that these are being run from the root of the r
     * Run the benchmarker with the default configuration (3 iterations, all models, all engines)
   * `./sbt 'netLogoWeb/benchmark --quick --comment "Redesigned turtle jumping"'`
     * Run the quick benchmarking mode (1 iteration, BZ Benchmark, only in V8), using the comment "Redesigned turtle jumping"
+  * `./sbt 'netLogoWeb/benchmark --iters 5 --engine nashorn --models "Wealth Benchmark" "Heatbugs Benchmark" "Erosion Benchmark"'`
+    * Run 5 iterations each of three different models in the Nashorn engine.  
   * `./sbt netLogoWeb/benchmark --count 9001 --engine oracle mozilla`
     * Run the benchmarker **9001** times in both Nashorn and SpiderMonkey. (P.S. This will take **forever**.)
