@@ -2,7 +2,7 @@ This document mainly concerns itself with CoffeeScript-related formatting.  For 
 
 - [Small Commits](https://github.com/NetLogo/NetLogo/wiki/Code-formatting#commits)
 - [Line Length Limit of 120](https://github.com/NetLogo/NetLogo/wiki/Code-formatting#line-length)
-- [Whitespace](https://github.com/NetLogo/NetLogo/wiki/Code-formatting#whitespace)
+- [Whitespace (2 space indents, no tabs)](https://github.com/NetLogo/NetLogo/wiki/Code-formatting#whitespace)
 - [String Concatenation](https://github.com/NetLogo/NetLogo/wiki/Code-formatting#string-concatenation)
 - [Naming Things](https://github.com/NetLogo/NetLogo/wiki/Code-formatting#naming)
 - [Binding Variables for Clarity](https://github.com/NetLogo/NetLogo/wiki/Code-formatting#binding)
