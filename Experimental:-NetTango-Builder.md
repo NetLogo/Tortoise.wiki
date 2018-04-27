@@ -5,16 +5,14 @@ The goal of the NetTango Builder is to make it easy to create stand-alone HTML p
 The intended workflow is:
 
 - Choose a model from the library or import a created model from your computer and update it for a block-based interaction.
-- Create a 1 or more block workspaces that hold model-specific block definitions.
-- Create appropriate block definitions to allow interaction with the model.
-  - A critical part here is defining procedures blocks.  These will be the bridges between the NetLogo model and the NetTango blocks.
+- Create one or more block workspaces that hold model-specific block definitions.
+- Create appropriate block definitions inside each block workspace to allow interaction with the model.
+  - A critical part here is defining **procedure blocks**.  These will be the bridges between the NetLogo model and the NetTango blocks.
 - Update the model code to use the procedures defined in the workspaces.  
 - Test and tweak until it's ready.
 - Export the finished HTML page, post it somewhere, and use!
 
 ### Buttons
-
-A walkthrough of the various NetTango Builder buttons:
 
 - **Add New Block Space** - adds a new, separate block workspace.  Multiple block workspaces can be used to separate logical content - Sheep from Wolves, Setup from Actions, whatever is appropriate to the model.
 - **Refresh Model Styles** - re-applies any extra CSS changes from the **Extra CSS to include** text area to the model.
