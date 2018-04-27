@@ -12,6 +12,8 @@ The intended workflow is:
 - Test and tweak until it's ready.
 - Export the finished HTML page, post it somewhere, and use!
 
+### Buttons
+
 A walkthrough of the various NetTango Builder buttons:
 
 - **Add New Block Space** - adds a new, separate block workspace.  Multiple block workspaces can be used to separate logical content - Sheep from Wolves, Setup from Actions, whatever is appropriate to the model.
@@ -40,7 +42,7 @@ If there is some feature not yet available or a change that's not possible in th
 
 Hit the **Load WSP Testing Defaults** button at the bottom to load up a pre-made version of Wolf-Sheep Predation for NetTango.  It includes some example blocks to give you an idea of how things work.  Make sure to check how the procedures are defined and used in the code tab of the model.
 
-## Missing Features / Improvements
+## Needed Features / Improvements
 
 In addition to a bunch of smaller bug fixes and code rework, here are the features that should be implemented, in no particular order:
 
