@@ -2,9 +2,9 @@ This page is sparse at the moment, but more will be added.
 
 ## Model Dump Checks
 
-Tortoise contains a set of model dumps - that is the generate Javascript from compiling the NetLogo code of some of our models.  This is maintained to give a "last resort" check to make sure that the changes made to the compiler are resulting in the intended Javascript in the outputted code.  The Javascript files are store in `resources/test/dumps`.  
+Tortoise contains a set of model dumps - the generated Javascript from compiling the NetLogo code of some of our models.  This is maintained to give a "last resort" check to make sure that the changes made to the compiler are resulting in the intended Javascript in the outputted code.  The Javascript files are stored in `resources/test/dumps`.  
 
-To check the model dumps, in the sbt console run: `compilerJVM/testOnly *TestModelDumps`  When this task runs, it will store any Javascript files that do not match in `target/`. 
+To check the model dumps against your Tortoise changes, in the sbt console run: `compilerJVM/testOnly *TestModelDumps`  When this task runs, it will store any Javascript files that do not match in `target/` and notify you by failing the test. 
  
 If the change is intended, then the model dumps Javascript files must be updated and committed.  This is as simple as copying the `target/*.js` files back over the `resources/test/dumps` files.  
 
