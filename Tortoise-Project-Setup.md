@@ -16,4 +16,4 @@ mv target/*.js resources/test/dumps/
 
 Note this won't delete dumps for models that have been renamed or deleted. 
 
-When model Javascript dumps are updated, they're generally added as a single stand-alone commit, [like this](https://github.com/NetLogo/Tortoise/commit/667abbf4372da5cf220a294440b877c397f3f298).  
+When model Javascript dumps are updated, they're generally added as a single stand-alone commit directly after the commit(s) that caused the Javascript output to change, [like this](https://github.com/NetLogo/Tortoise/commit/667abbf4372da5cf220a294440b877c397f3f298).  
