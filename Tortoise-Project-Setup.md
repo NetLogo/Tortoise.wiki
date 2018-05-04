@@ -21,7 +21,7 @@ There are a few categories the Tortoise tests are divided into.
   - Because the `TestCommands` can take a long time to run, it's nice pick just the one you're interested in testing out, like this:  `netLogoWeb/testOnly *TestCommands -- -z Ask` - run all command tests with "Ask" in the title
 - There are standard arrange, act, assert tests for different parts of the Scala codebase as well, in `compiler/shared/src/test/scala`, `compiler/js/src/test/scala`, `compiler/jvm/src/test/scala/json`, and `netlogo-web/src/test/scala`.
 - There is a **Scala style checker** setup that checks for common code-formatting issues.  You can use the `stylecheck` task in sbt to check all the Scala sub-projects.
-- There are model Javascript compilation dump tests, more on that below.
+- There are model Javascript compilation dump tests, [more on that below](https://github.com/NetLogo/Tortoise/wiki/Tortoise-Project-Setup#model-dump-checks).
 
 Tests are also categories by speed, with the options being crawl, slow, medium, and fast.
 
