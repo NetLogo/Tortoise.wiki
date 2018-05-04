@@ -1,4 +1,4 @@
-The Tortoise repository is split into sever sbt sub-projects.  Per the architecture guide, these are the folders in the main repo:
+The Tortoise repository is split into sever sbt sub-projects.  Per [the architecture guide](https://github.com/NetLogo/Tortoise/wiki/Architecture), these are the folders in the main repo:
 
 - `compiler` - a split Scala/Scala.js project that uses the NetLogo parser to turn NetLogo code into Javascript.
 - `engine` - a CoffeeScript project for running models.
@@ -13,10 +13,10 @@ The Tortoise repository is split into sever sbt sub-projects.  Per the architect
 There are a few categories the Tortoise tests are divided into.
 
 - **Docking tests** are tests that use the headless version of NetLogo to run some NetLogo code, then use Tortoise to run the same code, and compare the results to make sure they are identical.  This code can be stand-alone snippets or it can be full-fledged model runs.  The state of each test is exported to JSON and the JSON is compared to identify any discrepencies.  As such, these tests can be very slow.
-  - The docking tests for NetLogo code snippets lives in the `netlogo-web/src/test/scala/dock` folder.
-  - The docking tests for full model run comparisons are defined in `TestModels.scala`.
+  - The docking tests for NetLogo code snippets lives in the [`netlogo-web/src/test/scala/dock`](https://github.com/NetLogo/Tortoise/tree/master/netlogo-web/src/test/scala/dock) folder.
+  - The docking tests for full model run comparisons are defined in [`TestModels.scala`](https://github.com/NetLogo/Tortoise/blob/master/netlogo-web/src/test/scala/dock/TestModels.scala).
 - **Language tests** are tests that run NetLogo code snippets directly and contain assertions as to what the results should be.  Most of the language tests are actually defined in NetLogo desktop and are imported for use by Tortoise.
-  - The exception is the `Tortoise.txt` file, which is a good place to temporarily put NetLogo code to quickly test while working on an issue in Tortoise.
+  - The exception is [the `Tortoise.txt` file](https://github.com/NetLogo/Tortoise/blob/master/resources/test/commands/Tortoise.txt), which is a good place to temporarily put NetLogo code to quickly test while working on an issue in Tortoise.  Run with `netLogoWeb/testOnly *TestCommands -- -z Tortoise`
   - The language tests are broadly split into `TestCommands` and `TestReporters`, with further divisions by NetLogo language primitive.
   - Because the `TestCommands` can take a long time to run, it's nice pick just the one you're interested in testing out, like this:  `netLogoWeb/testOnly *TestCommands -- -z Ask` - run all command tests with "Ask" in the title
 - There are standard arrange, act, assert tests for different parts of the Scala codebase as well, in `compiler/shared/src/test/scala`, `compiler/js/src/test/scala`, `compiler/jvm/src/test/scala/json`, and `netlogo-web/src/test/scala`.
@@ -54,7 +54,7 @@ These tests take a long time to finish, so in general it's easier to let the bui
 
 ## Model Dump Checks
 
-Tortoise contains a set of model dumps - the generated Javascript from compiling the NetLogo code of some of our models.  This is maintained to give a "last resort" check to make sure that the changes made to the compiler are resulting in the intended Javascript in the outputted code.  The Javascript files are stored in `resources/test/dumps`.
+Tortoise contains a set of model dumps - the generated Javascript from compiling the NetLogo code of some of our models.  This is maintained to give a "last resort" check to make sure that the changes made to the compiler are resulting in the intended Javascript in the outputted code.  The Javascript files are stored in [`resources/test/dumps`](https://github.com/NetLogo/Tortoise/tree/master/resources/test/dumps).
 
 To check the model dumps against your Tortoise changes, in the sbt console run: `compilerJVM/testOnly *TestModelDumps`  When this task runs, it will store any Javascript files that do not match in `target/` and notify you by failing the test.
 
