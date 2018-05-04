@@ -1,19 +1,69 @@
-This page is sparse at the moment, but more will be added.
+The Tortoise repository is split into sever sbt sub-projects.  Per the architecture guide, these are the folders in the main repo:
+
+- `compiler` - a split Scala/Scala.js project that uses the NetLogo parser to turn NetLogo code into Javascript.
+- `engine` - a CoffeeScript project for running models.
+- `macros` - a split Scala/Scala.js project that provides some JSON serialization features.
+- `models` - This is a git sub-module, referring to the NetLogo models library repository.
+- `netlogo-web` - This contains test code for the compiler and engine, along with some utility functionality (benchmarking, Tortoise execution shell) and is used to bundle the final compiler and engine Javascript files together.
+- `project` - This contains sbt project setup and configuration files.
+- `resources` - Contains a NetLogo language test file, `Tortoise.txt`, along with a set of model Javascript dumps.
+
+## Tests
+
+There are a few categories the Tortoise tests are divided into.
+
+- **Docking tests** are tests that use the headless version of NetLogo to run some NetLogo code, then use Tortoise to run the same code, and compare the results to make sure they are identical.  This code can be stand-alone snippets or it can be full-fledged model runs.  The state of each test is exported to JSON and the JSON is compared to identify any discrepencies.  As such, these tests can be very slow.
+  - The docking tests for NetLogo code snippets lives in the `netlogo-web/src/test/scala/dock` folder.
+  - The docking tests for full model run comparisons are defined in `TestModels.scala`.
+- **Language tests** are tests that run NetLogo code snippets directly and contain assertions as to what the results should be.  Most of the language tests are actually defined in NetLogo desktop and are imported for use by Tortoise.
+  - The exception is the `Tortoise.txt` file, which is a good place to temporarily put NetLogo code to quickly test while working on an issue in Tortoise.
+  - The language tests are broadly split into `TestCommands` and `TestReporters`, with further divisions by NetLogo language primitive.
+  - Because the `TestCommands` can take a long time to run, it's nice pick just the one you're interested in testing out, like this:  `netLogoWeb/testOnly *TestCommands -- -z Ask` - run all command tests with "Ask" in the title
+- There are standard arrange, act, assert tests for different parts of the Scala codebase as well, in `compiler/shared/src/test/scala`, `compiler/js/src/test/scala`, `compiler/jvm/src/test/scala/json`, and `netlogo-web/src/test/scala`.
+- There is a **Scala style checker** setup that checks for common code-formatting issues.  You can use the `stylecheck` task in sbt to check all the Scala sub-projects.
+- There are model Javascript compilation dump tests, more on that below.
+
+Tests are also categories by speed, with the options being crawl, slow, medium, and fast.
+
+Here is a good set of relatively quick smoke tests to run before pushing a branch up to Github or making a pull request (besides the tests for whatever fix or feature you're working on, of course):
+
+```
+netLogoWeb/test:fast
+netLogoWeb/testOnly *Reporters
+netLogoWeb/testOnly *TestModels -- -z Wolf
+compilerJS/test
+compilerJVM/test
+stylecheck
+```
+
+Here is the full lists of tests that are run by our build tool when a branch is pushed to Github:
+
+```
+compilerJVM/test:compile
+compilerJVM/test:test
+compilerJVM/depend
+compilerJS/test:compile
+compilerJS/test:test
+netLogoWeb/test:compile
+netLogoWeb/test:fast
+netLogoWeb/test:language
+netLogoWeb/test:crawl
+```
+
+These tests take a long time to finish, so in general it's easier to let the build tool handle running them and report back any problems.
 
 ## Model Dump Checks
 
-Tortoise contains a set of model dumps - the generated Javascript from compiling the NetLogo code of some of our models.  This is maintained to give a "last resort" check to make sure that the changes made to the compiler are resulting in the intended Javascript in the outputted code.  The Javascript files are stored in `resources/test/dumps`.  
+Tortoise contains a set of model dumps - the generated Javascript from compiling the NetLogo code of some of our models.  This is maintained to give a "last resort" check to make sure that the changes made to the compiler are resulting in the intended Javascript in the outputted code.  The Javascript files are stored in `resources/test/dumps`.
 
-To check the model dumps against your Tortoise changes, in the sbt console run: `compilerJVM/testOnly *TestModelDumps`  When this task runs, it will store any Javascript files that do not match in `target/` and notify you by failing the test. 
- 
-If the change is intended, then the model dumps Javascript files must be updated and committed.  This is as simple as copying the `target/*.js` files back over the `resources/test/dumps` files.  
+To check the model dumps against your Tortoise changes, in the sbt console run: `compilerJVM/testOnly *TestModelDumps`  When this task runs, it will store any Javascript files that do not match in `target/` and notify you by failing the test.
 
-Using macOS bash terminal, you can do:  
+If the change is intended, then the model dumps Javascript files must be updated and committed.  This is as simple as copying the `target/*.js` files back over the `resources/test/dumps` files.  Using macOS bash terminal, you can do:
 
 ```
 mv target/*.js resources/test/dumps/
 ```
 
-Note this won't delete dumps for models that have been renamed or deleted. 
+Note this won't delete dumps for models that have been renamed or deleted.
 
-When model Javascript dumps are updated, they're generally added as a single stand-alone commit directly after the commit(s) that caused the Javascript output to change, [like this](https://github.com/NetLogo/Tortoise/commit/667abbf4372da5cf220a294440b877c397f3f298).  
+When model Javascript dumps are updated, they're generally added as a single stand-alone commit directly after the commit(s) that caused the Javascript output to change, [like this](https://github.com/NetLogo/Tortoise/commit/667abbf4372da5cf220a294440b877c397f3f298).
