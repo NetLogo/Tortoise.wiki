@@ -46,7 +46,6 @@
     * import-drawing (implemented)
     * import-pcolors
     * import-pcolors-rgb
-    * import-world (implemented)
     * display
     * no-display
     * wait
