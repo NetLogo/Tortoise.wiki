@@ -39,11 +39,11 @@ We assume we want to implement the `"AnyWith1"` optimization in this process, as
 
 - AnyOther*
 - AnyOtherWith
-- AnyWith1
-- AnyWith2
-- AnyWith3
-- AnyWith4
-- AnyWith5
+- AnyWith1*
+- AnyWith2*
+- AnyWith3*
+- AnyWith4*
+- AnyWith5*
 - CountOther*
 - CountOtherWith
 - CountWith*
