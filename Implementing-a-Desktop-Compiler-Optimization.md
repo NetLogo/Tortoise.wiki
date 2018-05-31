@@ -30,7 +30,7 @@ We assume we want to implement the `"AnyWith1"` optimization in this process, as
 - In Tortoise, add the optimized code in the appropriate place in the engine, depending on the prim and optimization.
   - For `_anywith`, this applies to agent sets, so we'd look to an agent set class to implement it.  
 - Run tests, work on it until it passes.
-- Run a broader set of tests (`netLogoWeb/test:fast` and `netLogoWeb/test *Reporters` are good ones), make sure they all still pass.  
+- Run a broader set of tests (`netLogoWeb/test:fast` and `netLogoWeb/testOnly *Reporters` are good ones), make sure they all still pass.  
 - Publish the **Tortoise** artifacts locally and use them in **Galapagos** to test a model using the now optimized primitives.  You should be able to use a web developer console to actually step through your optimized code.  
 
 ## Desktop Compiler Optimizations
