@@ -45,7 +45,7 @@ We assume we want to implement the `"AnyWith1"` optimization in this process, as
 - AnyWith4*
 - AnyWith5*
 - CountOther*
-- CountOtherWith
+- CountOtherWith*
 - CountWith*
 - Nsum*
 - Nsum4*
