@@ -38,7 +38,7 @@ We assume we want to implement the `"AnyWith1"` optimization in this process, as
 `*` means already implemented.
 
 - AnyOther*
-- AnyOtherWith
+- AnyOtherWith*
 - AnyWith1*
 - AnyWith2*
 - AnyWith3*
