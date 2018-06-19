@@ -45,13 +45,13 @@ Hit the **Load WSP Testing Defaults** button at the bottom to load up a pre-made
 In addition to a bunch of smaller bug fixes and code rework, here are the features that should be implemented, in no particular order:
 
 - Undo and redo support for everything.
-- Better sizing options for block workspaces - divide them up by percentages or strict user-defined widths.
 - `ifelse` blocks need proper support.
 - Support including a default setup in the workspaces so there are code blocks "ready to run or modify" in the exported page.
-- Ability to delete parameters from a block definition.
 - Proper handling of named "properties" for block definitions, in addition to "parameters".
 - Handle block definition re-ordering within a workspace.
 - Better validation for block definition input values.
 - Ability to edit the expression definitions, to include things in the expression edit besides the defaults, like model-specific variables.  
 - Ability to set the name of the exported HTML file (or at least set it to model title, or something meaningful).  
 - Ability to more easily test the model and see how it will appear without needing to do a full export.  
+- Done - Better sizing options for block workspaces - divide them up by percentages or strict user-defined widths.
+- Done - Ability to delete parameters from a block definition.
