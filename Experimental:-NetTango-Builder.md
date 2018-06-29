@@ -18,7 +18,7 @@ The intended workflow is:
 - **Refresh Model Styles** - re-applies any extra CSS changes from the **Extra CSS to include** text area to the model.
 - **Save NetTango Progress** - saves the NetLogo model, NetTango block spaces, and visual tweaks into your browser's local storage.  If you close and re-open the builder page you can pick up where you left off.
 - **Export NetTango Page** - creates a standalone HTML page that contains the NetLogo model, the NetTango spaces, and the visual tweaks ready to use.  Also saves your work to local storage.
-- **Clear Model and Spaces** - everything will be gone, and you'll have a blank slate to start from.
+- **Clear Model and Spaces** - everything will be gone, and you'll have a blank slate to start from.  Note, if you hit this on accident (even though it confirms), you can reload the page and you'll be back at the last point before you saved or exported.
 - **Export NetTango JSON** - exports the NetLogo model and NetTango workspaces into a text file so you can do whatever you'd like with it - keep it in a better storage area, share it with someone else, or use it on a different computer.  Also saves your work to local storage.
 - **Import NetTango JSON** - imports a file created with the **Export NetTango JSON** button.
 
@@ -34,7 +34,7 @@ You can also write any CSS you'd like included in the exported HTML in the **Ext
 
 ### Manual Changes to NetTango Spaces
 
-If there is some feature not yet available or a change that's not possible in the NetTango Builder, you may be able to handle it by directly editing the NetTango block workspace JSON.  As an example:  editing the order of block definitions in a workspace.  Each block workspace contains the exact **Block Definition JSON** that is used by NetTango; it's updated as you work.  For a manual edit, I recommend copying the JSON into a nice text editor, modifying it there, and then pasting the results back in.  Then hit the **Apply JSON to Space** button and you should see the updates applied.  
+If there is some feature not yet available or a change that's not possible in the NetTango Builder, you may be able to handle it by directly editing the NetTango block workspace JSON.  Each block workspace contains the exact **Block Definition JSON** that is used by NetTango; it's updated as you work.  For a manual edit, I recommend copying the JSON into a nice text editor, modifying it there, and then pasting the results back in.  Then hit the **Apply JSON to Space** button and you should see the updates applied.  
 
 ### Wolf-Sheep Testing Defaults
 
@@ -47,9 +47,9 @@ In addition to a bunch of smaller bug fixes and code rework, here are the featur
 - Undo and redo support for everything.
 - Better validation for block definition input values.
 - Ability to edit the expression definitions, to include things in the expression edit besides the defaults, like model-specific variables.  
-- Ability to set the name of the exported HTML file (or at least set it to model title, or something meaningful).  
+meaningful).  
 - Ability to more easily test the model and see how it will appear without needing to do a full export.  
-- Done - `ifelse` blocks need proper support.
+- Done - Ability to set the name of the exported HTML file (or at least set it to model title, or something - Done - `ifelse` blocks need proper support.
 - Done - Support including a default setup in the workspaces so there are code blocks "ready to run or modify" in the exported page.
 - Done - Proper handling of named "properties" for block definitions, in addition to "parameters".
 - Done - Handle block definition re-ordering within a workspace.
