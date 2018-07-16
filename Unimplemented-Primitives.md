@@ -83,3 +83,12 @@
     * user-directory
     * user-file
     * user-new-file
+
+### BehaviorSpace
+
+  * **Difficulty**: Probably not too tough
+  * **Description**: BehaviorSpace.  It manages these values under the hood.  It can expose them through the primitives mentioned below.
+  * **Jason’s Suggested Solution**: You could probably just have Baby BehaviorSpace pass these values into the engine when it starts a run.  Or you could pass in a prim config that just defers to a closure around a mutable variable that lives in Baby BehaviorSpace and gets altered as necessary.
+  * **Prims**:
+    * behaviorspace-experiment-name
+    * behaviorspace-run-number
