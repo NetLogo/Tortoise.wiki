@@ -1,1 +1,1 @@
-This doc moved to the [Galapagos wiki](https://github.com/NetLogo/Galapagos/wiki/Experimental:-NetTango-Builder).
+This doc moved to the [Galapagos wiki](https://github.com/NetLogo/Galapagos/wiki/NetTango-Builder).
