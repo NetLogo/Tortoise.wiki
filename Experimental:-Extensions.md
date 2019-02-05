@@ -36,3 +36,4 @@ Some extensions are already bundled with NetLogo Web.  These extensions are all 
 - CODAP Extension
 - NLMAP Extension
 - [[Experimental: Logging Extension]]
+- [[Experimental: Mini CSV Extension]]
