@@ -55,5 +55,5 @@ All primitives also accept an optional delimiter argument, which is a string of 
 observer> (mini-csv:from-string "1|2|3\n4|5|6" "|")
 observer: [[1 2 3] [4 5 6]]
 observer> (mini-csv:to-row [14 10 "red,blue" "red"] "|")
-observer: "14|10|delim,here|20"
+observer: "14|10|red,blue|red"
 ```
