@@ -7,3 +7,7 @@ Tortoise uses the GraalVM SDK in order to use the Graal Javascript compiler and 
 - In your terminal of choice, browse to the Tortoise repository folder and run `./sbt.sh` to start the `sbt` build tool for Tortoise using the GraalVM specified by your `GRAAL_HOME` variable.
 
 In the `sbt` console, try running `compilerJVM/compile` or `netLogoWeb/testOnly *TestReporters` to confirm everything is working.
+
+## Versions
+
+GraalVM is not yet at a "stable" 1.0 release.  As such things change and break between release candidate versions.  We'll try to keep Tortoise up-to-date with their releases, but if you have problems getting things working you may try downgrading to a release candidate that was know to work.  As of February 2019, Tortoise has bene updated to work with GraalVM RC12.
