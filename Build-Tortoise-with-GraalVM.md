@@ -10,4 +10,4 @@ In the `sbt` console, try running `compilerJVM/compile` or `netLogoWeb/testOnly 
 
 ## Versions
 
-GraalVM is not yet at a "stable" 1.0 release.  As such things change and break between release candidate versions.  We'll try to keep Tortoise up-to-date with their releases, but if you have problems getting things working you may try downgrading to a release candidate that was know to work.  As of February 2019, Tortoise has bene updated to work with GraalVM RC12.
+GraalVM is not yet at a "stable" 1.0 release.  As such things change and break between release candidate versions.  We'll try to keep Tortoise up-to-date with their releases, but if you have problems getting things working you may try downgrading to a release candidate that was known to work.  As of February 2019, Tortoise has been updated to work with GraalVM RC12.
