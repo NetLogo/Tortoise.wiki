@@ -51,7 +51,7 @@ We assume we want to implement the `"AnyWith1"` optimization in this process, as
 - Nsum4*
 - OneOfWith*
 - OtherWith*
-- PatchAt
+- PatchAt*
 - RandomConst
 - With*
 - WithOther*
