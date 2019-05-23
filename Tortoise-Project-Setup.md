@@ -25,16 +25,14 @@ There are a few categories the Tortoise tests are divided into.
 
 Tests are also categories by speed, with the options being crawl, slow, medium, and fast.
 
-Here is a good set of relatively quick smoke tests to run before pushing a branch up to Github or making a pull request (besides the tests for whatever fix or feature you're working on, of course):
+We added a script to run a relatively thorough and not too slow subset of tests.  This is good to run before finalizing commits for a PR or push up to GitHub to run the full test suite through the build server. 
 
 ```
-netLogoWeb/test:fast
-netLogoWeb/testOnly *Reporters
-netLogoWeb/testOnly *TestModels -- -z Wolf
-compilerJS/test
-compilerJVM/test
-stylecheck
+# from the root of the Tortoise repository:
+./resources/scripts/run-quick-tests.sh
 ```
+
+There is also a more in-depth `./resources/scripts/run-medium-tests.sh` script that will take a bit longer.  
 
 Here is the full lists of tests that are run by our build tool when a branch is pushed to Github:
 
