@@ -25,7 +25,7 @@ There are a few categories the Tortoise tests are divided into.
 
 Tests are also categories by speed, with the options being crawl, slow, medium, and fast.
 
-We added a script to run a relatively thorough and not too slow subset of tests.  This is good to run before finalizing commits for a PR or push up to GitHub to run the full test suite through the build server. 
+We added [a bash shell script](https://github.com/NetLogo/Tortoise/blob/master/resources/scripts/run-quick-tests.sh) to run a relatively thorough and not too slow subset of tests.  This is good to run before finalizing commits for a PR or push up to GitHub to run the full test suite through the build server. 
 
 ```
 # from the root of the Tortoise repository:
