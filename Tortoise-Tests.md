@@ -1,5 +1,3 @@
-## Tests
-
 There are a few categories the Tortoise tests are divided into.
 
 - **Docking tests** are tests that use the headless version of NetLogo to run some NetLogo code, then use Tortoise to run the same code, and compare the results to make sure they are identical.  This code can be stand-alone snippets or it can be full-fledged model runs.  The state of each test is exported to JSON and the JSON is compared to identify any discrepencies.  As such, these tests can be very slow.
