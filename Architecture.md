@@ -13,7 +13,7 @@
 
 The output of the compiler is JavaScript code.
 
-We aim to generate JavaScript code that will run in modern browsers. For testing purposes during development, we're using [Nashorn](http://openjdk.java.net/projects/nashorn/).
+We aim to generate JavaScript code that will run in modern browsers. For testing purposes during development, we're using [GraalVM](https://www.graalvm.org).
 
 ## Compilation environment
 
