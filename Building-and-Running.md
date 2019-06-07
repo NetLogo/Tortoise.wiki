@@ -16,8 +16,6 @@ In order to get started contributing to Tortoise, you'll need to get your system
 - Navigate into the root of the Tortoise repository directory, `cd Tortoise`.
 - Run `git submodule update --init` to make sure the `models` submodule is initialized.
 
-For more info on building and testing Tortoise, see [the Tortoise wiki](https://github.com/NetLogo/Tortoise/wiki).
-
 ## GraalVM Setup
 
 Tortoise uses the GraalVM SDK in order to use the Graal Javascript compiler and runtime to test the Javascript code that Tortoise generates.  To setup the GraalVM SDK to compile and test the Tortoise projects:
