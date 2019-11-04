@@ -28,6 +28,8 @@ Tortoise uses the GraalVM SDK in order to use the Graal Javascript compiler and 
 
 In the `sbt` console you started, try running `compilerJVM/compile` or `netLogoWeb/testOnly *TestReporters` to confirm everything is working.
 
+If you are running GraalVM on macOS Catalina and may get an error such as "<COMMAND> cannot be opened because the developer cannot be verified".  You will need to run a command to remove the quarantine from your GraalVM directory: `sudo xattr -r -d com.apple.quarantine $GRAAL_HOME`.
+
 ### GraalVM Versions
 
 GraalVM is not yet at a "stable" 1.0 release.  As such things change and break between release candidate versions.  We'll try to keep Tortoise up-to-date with their releases, but if you have problems getting things working you may try downgrading to a release candidate that was known to work.  As of February 2019, Tortoise has been updated to work with GraalVM RC12.
