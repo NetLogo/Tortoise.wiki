@@ -8,7 +8,7 @@ In order to get started contributing to Tortoise, you'll need to get your system
 - [Install Yarn](https://yarnpkg.com/en/docs/install), which is the package manager used by the Tortoise engine project.
 - [Install GraalVM](https://www.graalvm.org/downloads/), which is the Java runtime and Javascript environment used by Tortoise.  Community Edition should work fine.
     - A good place to install it is alongside whatever other Java JDKs you may have installed.
-    - Example install location on macOS: `/Library/Java/JavaVirtualMachines/graalvm-ce-1.0.0-rc12/`
+    - Example install location on macOS: `/Library/Java/JavaVirtualMachines/graalvm-ce-java8-20.0.0/`
 
 ## Repository Setup
 
@@ -21,7 +21,7 @@ In order to get started contributing to Tortoise, you'll need to get your system
 Tortoise uses the GraalVM SDK in order to use the Graal Javascript compiler and runtime to test the Javascript code that Tortoise generates.  To setup the GraalVM SDK to compile and test the Tortoise projects:
 
 - Add a `GRAAL_HOME` environment variable for the path that you installed GraalVM to, with the `/Contents/Home` subfolder appended.
-    - Example `~/.bash_profile` entry on macOS: `export GRAAL_HOME='/Library/Java/JavaVirtualMachines/graalvm-ce-1.0.0-rc12/Contents/Home'`
+    - Example `~/.bash_profile` entry on macOS: `export GRAAL_HOME='/Library/Java/JavaVirtualMachines/graalvm-ce-java8-20.0.0/Contents/Home'`
 - In your terminal of choice, browse to the Tortoise repository folder and run `./sbt.sh` to start the `sbt` build tool for Tortoise using the GraalVM specified by your `GRAAL_HOME` variable.
 - Launch SBT by running `./sbt.sh`.
     - Run `./sbt.sh` and **not** `sbt`.  The `./sbt.sh` shell script handles some pathing and other issues that you probably don't want to deal with.
@@ -32,7 +32,7 @@ If you are running GraalVM on macOS Catalina and may get an error such as "<COMM
 
 ### GraalVM Versions
 
-GraalVM is not yet at a "stable" 1.0 release.  As such things change and break between release candidate versions.  We'll try to keep Tortoise up-to-date with their releases, but if you have problems getting things working you may try downgrading to a release candidate that was known to work.  As of February 2019, Tortoise has been updated to work with GraalVM RC12.
+We try to keep Tortoise up-to-date with the GraalVM releases, but sometimes there are breaking changes that we haven't accommodated yet.  If you have problems getting things working you may try downgrading to a version that was known to work.  As of February 2020, Tortoise has been updated to work with GraalVM version 20.0.0, Java 8 edition.
 
 ## Next Steps
 
