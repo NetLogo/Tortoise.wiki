@@ -50,8 +50,16 @@ Once you're ready to publish your changes to test them out in a real environment
 
 Some extensions are already bundled with NetLogo Web.  These extensions are all experiemental and subject to change:
 
-- HTTP Req Extension
-- CODAP Extension
-- NLMAP Extension
-- [[Experimental: Logging Extension]]
-- [[Experimental: Mini CSV Extension]]
+- HTTP Req Extension - for sending HTTP requests.
+- CODAP Extension - for interacting with the CODAP service.
+- NLMAP Extension - a basic map or dictionary data type.
+- [[Experimental: Logging Extension]] - for logging model data to strings.
+- [[Experimental: Mini CSV Extension]] - for creating or splitting CSV strings.
+- Fetch extension - for getting data into NetLogo Web from external sources, like files and URLs.
+- Dialog - various dialogs to interact with the user of a model.
+- ImportA - for reading imported data back into NetLogo.
+- ExportThe - for converting NetLogo data into strings.
+- SendTo - for sending data from NetLogo Web to a local file of the user's choosing.
+- Store extension - for a persistent data store between model loads.
+
+Info and links to docs for many of these extensions is [in the NetLogo Web release notes](http://www.netlogoweb.org/whats-new#may24th2019-v2.6.0).
