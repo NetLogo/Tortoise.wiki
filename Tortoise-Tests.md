@@ -1,27 +1,34 @@
 There are a few categories the Tortoise tests are divided into.
 
-- **Docking tests** are tests that use the headless version of NetLogo to run some NetLogo code, then use Tortoise to run the same code, and compare the results to make sure they are identical.  This code can be stand-alone snippets or it can be full-fledged model runs.  The state of each test is exported to JSON and the JSON is compared to identify any discrepencies.  As such, these tests can be very slow.
-  - The docking tests for NetLogo code snippets lives in the [`netlogo-web/src/test/scala/dock`](https://github.com/NetLogo/Tortoise/tree/master/netlogo-web/src/test/scala/dock) folder.
-  - The docking tests for full model run comparisons are defined in [`TestModels.scala`](https://github.com/NetLogo/Tortoise/blob/master/netlogo-web/src/test/scala/dock/TestModels.scala).
-- **Language tests** are tests that run NetLogo code snippets directly and contain assertions as to what the results should be.  Most of the language tests are actually defined in NetLogo desktop and are imported for use by Tortoise.
-  - The exception is [the `Tortoise.txt` file](https://github.com/NetLogo/Tortoise/blob/master/resources/test/commands/Tortoise.txt), which is a good place to temporarily put NetLogo code to quickly test while working on an issue in Tortoise.  Run with `netLogoWeb/testOnly *TestCommands -- -z Tortoise`
-  - The language tests are broadly split into `TestCommands` and `TestReporters`, with further divisions by NetLogo language primitive.
-  - Because the `TestCommands` can take a long time to run, it's nice pick just the one you're interested in testing out, like this:  `netLogoWeb/testOnly *TestCommands -- -z Ask` - run all command tests with "Ask" in the title
-  - If some language tests fail, you can run the `browsefailures` sbt command it order to launch your default web browser with a local HTML file listing the failed tests.  Clicking on one of those will open a HTML file that you can inspect in the web developer console to more quickly debug the actual generated Javascript of the language test.
-- There are standard arrange, act, assert tests for different parts of the Scala codebase as well, in `compiler/shared/src/test/scala`, `compiler/js/src/test/scala`, `compiler/jvm/src/test/scala/json`, and `netlogo-web/src/test/scala`.
-- There is a **Scala style checker** setup that checks for common code-formatting issues.  You can use the `stylecheck` task in sbt to check all the Scala sub-projects.
-- There are model Javascript compilation dump tests, [more on that below](https://github.com/NetLogo/Tortoise/wiki/Tortoise-Project-Setup#model-dump-checks).
+**Docking tests** are tests that use the headless version of NetLogo to run some NetLogo code, then use Tortoise to run the same code, and compare the results to make sure they are identical.  This code can be stand-alone snippets or it can be full-fledged model runs.  The state of each test is exported to JSON and the JSON is compared to identify any discrepencies.  As such, these tests can be very slow.
 
-Tests are also categories by speed, with the options being crawl, slow, medium, and fast.
+- The docking tests for NetLogo code snippets lives in the [`netlogo-web/src/test/scala/dock`](https://github.com/NetLogo/Tortoise/tree/master/netlogo-web/src/test/scala/dock) folder.
+- The docking tests for full model run comparisons are defined in [`TestModels.scala`](https://github.com/NetLogo/Tortoise/blob/master/netlogo-web/src/test/scala/dock/TestModels.scala).
 
-We added [a bash shell script](https://github.com/NetLogo/Tortoise/blob/master/resources/scripts/run-quick-tests.sh) to run a relatively thorough and not too slow subset of tests.  This is good to run before finalizing commits for a PR or push up to GitHub to run the full test suite through the build server. 
+**Language tests** are tests that run NetLogo code snippets directly and contain assertions as to what the results should be.  Most of the language tests are actually defined in NetLogo desktop and are imported for use by Tortoise.
+
+- The exception is [the `Tortoise.txt` file](https://github.com/NetLogo/Tortoise/blob/master/resources/test/commands/Tortoise.txt), which is a good place to temporarily put NetLogo code to quickly test while working on an issue in Tortoise.  Run with `netLogoWeb/testOnly *TestCommands -- -z Tortoise`
+- The language tests are broadly split into `TestCommands` and `TestReporters`, with further divisions by NetLogo language primitive.
+- Because the `TestCommands` can take a long time to run, it's nice pick just the one you're interested in testing out, like this:  `netLogoWeb/testOnly *TestCommands -- -z Ask` - run all command tests with "Ask" in the title
+- If some language tests fail, you can run the `browseFailures` sbt command it order to launch your default web browser with a local HTML file listing the failed tests.  Clicking on one of those will open a HTML file that you can inspect in the web developer console to more quickly debug the actual generated Javascript of the language test.
+  - These tests are stored in `netlogo-web/target/last-test-run-reports/` as HTML files if you need to examine them yourself.  They are *not* automatically cleared or updated when tests *pass*, so you'll still see the files there after a successful test run.  This could cause confusion if you're just reloading the files in your browser while fixing an issue.
+
+There are standard arrange, act, assert tests for different parts of the Scala codebase as well, in `compiler/shared/src/test/scala`, `compiler/js/src/test/scala`, `compiler/jvm/src/test/scala/json`, and `netlogo-web/src/test/scala`.
+
+There is a **Scala style checker** setup that checks for common code-formatting issues.  You can use the `stylecheck` task in sbt to check all the Scala sub-projects.
+
+There are also model Javascript compilation dump tests, [more on that below](https://github.com/NetLogo/Tortoise/wiki/Tortoise-Project-Setup#model-dump-checks).
+
+Tests are also categories by speed, with the options being `crawl`, `slow`, `medium`, and `fast`.
+
+There is [a bash shell script](https://github.com/NetLogo/Tortoise/blob/master/resources/scripts/run-quick-tests.sh) to run a relatively thorough and not too slow subset of tests.  This is good to run before finalizing commits for a PR or push up to GitHub to run the full test suite through the build server.
 
 ```
 # from the root of the Tortoise repository:
 ./resources/scripts/run-quick-tests.sh
 ```
 
-There is also a more in-depth `./resources/scripts/run-medium-tests.sh` script that will take a bit longer.  
+There is also a more in-depth `./resources/scripts/run-medium-tests.sh` script that will take a bit longer.
 
 Here is the full lists of tests that are run by our build tool when a branch is pushed to Github:
 
