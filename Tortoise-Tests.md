@@ -5,7 +5,7 @@ There are a few categories the Tortoise tests are divided into.
 - The docking tests for NetLogo code snippets lives in the [`netlogo-web/src/test/scala/dock`](https://github.com/NetLogo/Tortoise/tree/master/netlogo-web/src/test/scala/dock) folder.
 - The docking tests for full model run comparisons are defined in [`TestModels.scala`](https://github.com/NetLogo/Tortoise/blob/master/netlogo-web/src/test/scala/dock/TestModels.scala).
 
-**Language tests** are tests that run NetLogo code snippets directly and contain assertions as to what the results should be.  Most of the language tests are actually defined in NetLogo desktop and are imported for use by Tortoise.
+**Language tests** are tests that run NetLogo code snippets directly and contain assertions as to what the results should be.  Most of the language tests are [actually defined in NetLogo desktop](https://github.com/NetLogo/NetLogo/wiki/Language-tests) and are imported for use by Tortoise.
 
 - The exception is [the `Tortoise.txt` file](https://github.com/NetLogo/Tortoise/blob/master/resources/test/commands/Tortoise.txt), which is a good place to temporarily put NetLogo code to quickly test while working on an issue in Tortoise.  Run with `netLogoWeb/testOnly *TestCommands -- -z Tortoise`
 - The language tests are broadly split into `TestCommands` and `TestReporters`, with further divisions by NetLogo language primitive.
