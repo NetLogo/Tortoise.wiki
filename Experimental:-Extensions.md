@@ -30,9 +30,9 @@ type ExtDef =
 
 ## Building, Testing, and Packaging
 
-Firstly, note that there is a Scala macro for the extension definition reader in the `macros` project, and that macro will not detect changes to the JSON files automatically.  When you update your extension's JSON file you'll need to manually clean the compiled macros code to get them to regenerate.  You do not need to clean the macros when you change the extension's code, only the JSON definitions.
+Firstly, note that there is a Scala macro for the extension definition reader in the `macros` project.  We have added an sbt task that should handle automatically re-compiling these macros each time there is a change in an extension's JSON file.  This means when you run `compilerJVM/compile` the extensions macros will be recompiled automatically only if there is a change.  This does not affect how the engine is compiled when you change the extension's code, only the JSON definitions that are provided to the compiler.
 
-In an sbt console you can do this with the `clean` command for the JS and JVM versions of the project:
+If for some reason you need to re-run the macros compilation (perhaps you believe it's not regenerating the extensions list for the compiler correctly), in an sbt console you can do this with the `clean` command for the JS and JVM versions of the project:
 
 ```
 ; macrosJS/clean ; macrosJVM/clean
