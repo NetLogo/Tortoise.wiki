@@ -53,7 +53,7 @@ Some extensions are already bundled with NetLogo Web.  These extensions are all 
 - CODAP Extension - for interacting with the CODAP service.
 - NLMAP Extension - a basic map or dictionary data type.
 - [[Experimental: Logging Extension]] - for logging model data to strings.
-- [[Experimental: Mini CSV Extension]] - for creating or splitting CSV strings.
+- [[Experimental: CSV Extension]]* - for creating or splitting CSV strings.
 - Array* - A simple array data structure for models
 - Fetch* - for getting data into NetLogo Web from external sources, like files and URLs.
 - Dialog* - various dialogs to interact with the user of a model.
