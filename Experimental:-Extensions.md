@@ -13,8 +13,7 @@ type ArgType = "unit" ('void' type; only appears in return type; indicates that 
 
 type PrimDef =
   {
-    name: string (name in NetLogo)
-  , actionName: string (name of property in the `prims` field of the object exported by the extension in JavaScript)
+    name: string (name in NetLogo, used to access the Javascript implementation as a field of the `prims` object given by the extension)
   , argTypes: array[ArgType | { type: ArgType, isRepeatable: boolean (default: false) }] (default: [])
   , returnType: ArgType (default: "unit")
   , isInfix: boolean (default: false)
