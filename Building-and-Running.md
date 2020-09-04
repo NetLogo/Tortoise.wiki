@@ -15,6 +15,7 @@ In order to get started contributing to Tortoise, you'll need to get your system
 - Clone the repository:  `git clone https://github.com/NetLogo/Tortoise.git`
 - Navigate into the root of the Tortoise repository directory, `cd Tortoise`.
 - Run `git submodule update --init` to make sure the `models` submodule is initialized.
+- You will probably also need `grunt` installed globally on your machine, `sudo npm install -g grunt-cli`.
 
 ## GraalVM Setup
 
