@@ -35,23 +35,7 @@ We assume we want to implement the `"AnyWith1"` optimization in this process, as
 
 ## Desktop Compiler Optimizations
 
-`*` means already implemented.
+Only these optimizations remain to be implemented as of September 2020, [see the `Optimizations.scala` file](https://github.com/NetLogo/NetLogo/blob/hexy/netlogo-core/src/main/nvm/Optimizations.scala) for the full list.
 
-- AnyOther*
-- AnyOtherWith*
-- AnyWith1*
-- AnyWith2*
-- AnyWith3*
-- AnyWith4*
-- AnyWith5*
-- CountOther*
-- CountOtherWith*
-- CountWith*
-- Nsum*
-- Nsum4*
-- OneOfWith*
-- OtherWith*
-- PatchAt*
+- CountWith
 - RandomConst
-- With*
-- WithOther*
