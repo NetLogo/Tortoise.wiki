@@ -1,4 +1,4 @@
-We have an existing ticket to [implement the desktop compiler's optimizations in Tortoise](https://github.com/NetLogo/Tortoise/issues/176).  This is a brief overview on the process to follow to implement one of them.  
+We have a closed ticket to [implement the desktop compiler's optimizations in Tortoise](https://github.com/NetLogo/Tortoise/issues/176).  This is a brief overview on the process to follow to implement one of them.  
 
 You may wish to start by reading up on how the [NetLogo desktop compiler architecture](https://github.com/NetLogo/NetLogo/wiki/Compiler-architecture), paying particular attention to the optimization steps.    
 
@@ -35,7 +35,4 @@ We assume we want to implement the `"AnyWith1"` optimization in this process, as
 
 ## Desktop Compiler Optimizations
 
-Only these optimizations remain to be implemented as of September 2020, [see the `Optimizations.scala` file](https://github.com/NetLogo/NetLogo/blob/hexy/netlogo-core/src/main/nvm/Optimizations.scala) for the full list.
-
-- CountWith
-- RandomConst
+All desktop compiler optimizations are implemented as of September 2020.  [see the `Optimizations.scala` file](https://github.com/NetLogo/NetLogo/blob/hexy/netlogo-core/src/main/nvm/Optimizations.scala) for the full list and to check if maybe we're missing some new ones (hopefully a docking test or model test would fail if so).
