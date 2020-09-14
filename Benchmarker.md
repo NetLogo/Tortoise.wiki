@@ -10,6 +10,8 @@ The benchmarker also accepts some options to customize your benchmarking runs.  
     * Takes no arguments.  Overrides all of the options listed below to force a fast benchmarking run (1 iteration of BZ Benchmark in V8).
   * `--count`/`--iters`/`--num`
     * Takes one argument, which is the number of times you would like the benchmarks run in each engine.  The default value is `3`.
+  * `--ticks`
+    * Takes one argument, which is the number of ticks to run the `go` procedure of a model for if that model doesn't have its own `benchmark` procedure.  The default is `100`.  Note that `setup` will also be assumed to exist and be run first when using this option.
   * `--engine`
     * Takes one or more arguments, each of which indicates an engine in which the benchmarks should be run.  `node`, `v8`, `google`, or `chrome` indicates V8; `mozilla`, `firefox`, or `spidermonkey` indicates SpiderMonkey; `java`, `oracle`, `rhino`, or `nashorn` indicates Nashorn.
 
