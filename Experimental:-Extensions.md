@@ -68,9 +68,9 @@ Info and links to docs for many of these extensions is [in the NetLogo Web relea
 
 A `*` indicates the extension has a compatible NetLogo desktop version.
 
-## Unimplemented Primitives
+## Unimplemented Extensions
 
-The following primitives come bundled with NetLogo desktop, but are not yet supported by NetLogo Web.
+The following extensions come bundled with NetLogo desktop, but are not yet supported by NetLogo Web.
 
 - Arduino
 - Bitmap
