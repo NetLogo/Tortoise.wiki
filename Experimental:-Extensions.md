@@ -31,9 +31,47 @@ type ExtDef =
   }
 ```
 
+## Import and Export of Extension State
+
+If your extensions adds a `porter` field with an object that implements the `ExtensionPorter` interface, it will be called to handle exporting objects your extension made as well as for handling any global state.  The intermediate types for exporting your extension objects and extension global state are [the `ExportedExtensionObject`](https://github.com/NetLogo/Tortoise/blob/master/engine/src/main/coffee/serialize/exportstructures.coffee#L177-L180) and [the `ExportedExtension`](https://github.com/NetLogo/Tortoise/blob/master/engine/src/main/coffee/serialize/exportstructures.coffee#L165-L169).
+
+For an example, see the [`SingleObjectExtensionPorter` which handles extensions whose only state is a single type of extension object](https://github.com/NetLogo/Tortoise/blob/master/engine/src/main/coffee/engine/core/world/singleobjectextensionporter.coffee), such as Array, Matrix, and Table.
+
+If your extension implements only global state (no extension objects), you can have `canHandle()` return `false` and ignore the object import/export functions entirely.
+
+```
+type ExtensionPorter[T] = {
+  extensionName: String,
+
+  canHandle: (Any) => Boolean,
+
+  dump: (T, (Any) => String) => String,
+
+  // turn an object into an ExportedExtensionObject for reloading later or serializing
+  exportObject: (T, (Any) => Any) => ExportedExtensionObject,
+  // turn your extension state into an `ExportedExtension` for reloading later or serializing
+  export:       (Array[ExportedExtensionObject]) => ExportedExtension
+
+  // turn an ExportedExtensionObject into a string for storing
+  formatObject: (ExportedExtensionObject, (Any) => String) => String
+  // turn your extension state into a string for storing
+  format:       (ExportedExtension, (Any) => String) => String
+
+  // read a string produced by `formatObject()` back into an ExportedExtensionObject for reloading
+  readObject: (String, String, (String) => Any) => ExportedExtensionObject
+  // read a string produce by `format()` back into an ExportedExtension for reloading
+  read:       (String, (String) => Any) => ExportedExtension
+
+  // reload an extension object's state
+  importObject: (ExportedExtension, ExtensionPlaceholder, (Any) => Any)) => T
+  // reload your extensions global state
+  import:       (ExportedExtension, (Any) => Any) => Unit
+}
+```
+
 ## Building, Testing, and Packaging
 
-Firstly, note that there is a Scala macro for the extension definition reader in the `macros` project.  We have added an sbt task that should handle automatically re-compiling these macros each time there is a change in an extension's JSON file.  This means when you run `compilerJVM/compile` the extensions macros will be recompiled automatically only if there is a change.  This does not affect how the engine is compiled when you change the extension's code, only the JSON definitions that are provided to the compiler.
+There is a Scala macro for the extension definition reader in the `macros` project.  We have added an sbt task that should handle automatically re-compiling these macros each time there is a change in an extension's JSON file.  This means when you run `compilerJVM/compile` the extensions macros will be recompiled automatically only if there is a change.  This does not affect how the engine is compiled when you change the extension's code, only the JSON definitions that are provided to the compiler.
 
 If for some reason you need to re-run the macros compilation (perhaps you believe it's not regenerating the extensions list for the compiler correctly), in an sbt console you can do this with the `clean` command for the JS and JVM versions of the project:
 
