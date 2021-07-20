@@ -18,6 +18,10 @@ type PrimDef =
   , returnType: ArgType (default: "unit")
   , isInfix: boolean (default: false)
   , precedenceOffset: number (default: 0)
+  , defaultArgCount: number (default: 0)
+  , minimumArgCount: number (default: 0)
+  , agentClassString: AgentClassString (string like "OTPL", "O---", "-TP-", and so on, default "OTPL")
+  , blockAgentClassString: Optional[AgentClassString]
   }
 
 type ExtDef =
