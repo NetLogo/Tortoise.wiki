@@ -9,26 +9,24 @@ Creating an extension requires providing at least two items to the Tortoise comp
 The following describes the grammar for defining an extension's `.json` defs file.
 
 ```scala
-type ArgType = "unit" ('void' type; only appears in return type; indicates that this is a command, not a reporter) | "agentset" | "agent" | "booleanblock" | "boolean" | "bracketed" | "codeblock" | "commandblock" | "command" | "linkset" | "link" | "list" | "nobody" | "numberblock" | "number" | "optional" | "otherblock" | "patchset" | "patch" | "readable" | "reference" | "reporterblock" | "reporter" | "string" | "symbol" | "turtleset" | "turtle" | "wildcard"
+type ArgType = "unit" /* 'void' type; only appears in return type; indicates that this is a command, not a reporter */ | "agentset" | "agent" | "booleanblock" | "boolean" | "bracketed" | "codeblock" | "commandblock" | "command" | "linkset" | "link" | "list" | "nobody" | "numberblock" | "number" | "optional" | "otherblock" | "patchset" | "patch" | "readable" | "reference" | "reporterblock" | "reporter" | "string" | "symbol" | "turtleset" | "turtle" | "wildcard"
 
-type PrimDef =
-  {
-    name: string (name in NetLogo, used to access the Javascript implementation as a field of the `prims` object given by the extension)
-  , argTypes: array[ArgType | { type: ArgType, isRepeatable: boolean (default: false) }] (default: [])
-  , returnType: ArgType (default: "unit")
-  , isInfix: boolean (default: false)
-  , precedenceOffset: number (default: 0)
-  , defaultArgCount: number (default: 0)
-  , minimumArgCount: number (default: 0)
-  , agentClassString: AgentClassString (string like "OTPL", "O---", "-TP-", and so on, default "OTPL")
-  , blockAgentClassString: Optional[AgentClassString]
-  }
+type PrimDef = {
+  name: String // name in NetLogo, used to access the Javascript implementation as a field of the `prims` object given by the extension
+, argTypes: Array[ArgType | { type: ArgType, isRepeatable: boolean (default: false) }] // default: []
+, returnType: ArgType // default: "unit", defines a reporter if not "unit"
+, isInfix: Boolean // default: false, reporter only
+, precedenceOffset: Number // default: 0, reporter only
+, defaultArgCount: Number // default: 0
+, minimumArgCount: Number // default: 0
+, agentClassString: AgentClassString // string like "OTPL", "O---", "-TP-", and so on, default "OTPL"
+, blockAgentClassString: Option[AgentClassString]
+}
 
-type ExtDef =
-  {
-    name: string
-  , prims: array[PrimDef]
-  }
+type ExtDef = {
+  name: String
+, prims: Array[PrimDef]
+}
 ```
 
 ## Import and Export of Extension State
@@ -39,7 +37,7 @@ For an example, see the [`SingleObjectExtensionPorter` which handles extensions 
 
 If your extension implements only global state (no extension objects), you can have `canHandle()` return `false` and ignore the object import/export functions entirely.
 
-```
+```scala
 type ExtensionPorter[T] = {
   extensionName: String,
 
