@@ -9,11 +9,39 @@ Creating an extension requires providing at least two items to the Tortoise comp
 The following describes the grammar for defining an extension's `.json` defs file.
 
 ```scala
-type ArgType = "unit" /* 'void' type; only appears in return type; indicates that this is a command, not a reporter */ | "agentset" | "agent" | "booleanblock" | "boolean" | "bracketed" | "codeblock" | "commandblock" | "command" | "linkset" | "link" | "list" | "nobody" | "numberblock" | "number" | "optional" | "otherblock" | "patchset" | "patch" | "readable" | "reference" | "reporterblock" | "reporter" | "string" | "symbol" | "turtleset" | "turtle" | "wildcard"
+type ArgType = "unit" /* 'void' type; only appears in return type; indicates that this is a command, not a reporter */
+  | "agentset"
+  | "agent"
+  | "booleanblock"
+  | "boolean"
+  | "bracketed"
+  | "codeblock"
+  | "commandblock"
+  | "command"
+  | "linkset"
+  | "link"
+  | "list"
+  | "nobody"
+  | "numberblock"
+  | "number"
+  | "optional"
+  | "otherblock"
+  | "patchset"
+  | "patch"
+  | "readable"
+  | "reference"
+  | "reporterblock"
+  | "reporter"
+  | "string"
+  | "symbol"
+  | "turtleset"
+  | "turtle"
+  | "wildcard"
 
-type fancyArgType = { type: ArgType, isRepeatable: boolean (default: false) }
-
-type multiArgType = { types: Array[ArgType], isRepeatable: boolean (default: false) }
+// isRepeatable and isOptional default to false
+// isOptional is for "commandblock" ArgType only
+type fancyArgType = { type: ArgType, isRepeatable: boolean, isOptional: boolean }
+type multiArgType = { types: Array[ArgType], isRepeatable: boolean }
 
 type PrimDef = {
   name: String // name in NetLogo, used to access the Javascript implementation as a field of the `prims` object given by the extension
