@@ -11,9 +11,13 @@ The following describes the grammar for defining an extension's `.json` defs fil
 ```scala
 type ArgType = "unit" /* 'void' type; only appears in return type; indicates that this is a command, not a reporter */ | "agentset" | "agent" | "booleanblock" | "boolean" | "bracketed" | "codeblock" | "commandblock" | "command" | "linkset" | "link" | "list" | "nobody" | "numberblock" | "number" | "optional" | "otherblock" | "patchset" | "patch" | "readable" | "reference" | "reporterblock" | "reporter" | "string" | "symbol" | "turtleset" | "turtle" | "wildcard"
 
+type fancyArgType = { type: ArgType, isRepeatable: boolean (default: false) }
+
+type multiArgType = { types: Array[ArgType], isRepeatable: boolean (default: false) }
+
 type PrimDef = {
   name: String // name in NetLogo, used to access the Javascript implementation as a field of the `prims` object given by the extension
-, argTypes: Array[ArgType | { type: ArgType, isRepeatable: boolean (default: false) }] // default: []
+, argTypes: Array[ArgType | fancyArgType | multiArgType] // default: []
 , returnType: ArgType // default: "unit", defines a reporter if not "unit"
 , isInfix: Boolean // default: false, reporter only
 , precedenceOffset: Number // default: 0, reporter only
