@@ -8,7 +8,8 @@ In order to get started contributing to Tortoise, you'll need to get your system
 - [Install Yarn](https://yarnpkg.com/en/docs/install), which is the package manager used by the Tortoise engine project.
 - [Install GraalVM](https://www.graalvm.org/downloads/), which is the Java runtime and Javascript environment used by Tortoise.  Community Edition should work fine.
     - A good place to install it is alongside whatever other Java JDKs you may have installed.
-    - Example install location on macOS: `/Library/Java/JavaVirtualMachines/graalvm-ce-java8-20.0.0/`
+    - Example install location on macOS: `/Library/Java/JavaVirtualMachines/graalvm-ce-java17-22.2.0/`
+    - You will need to run `gu install js` in the `bin` folder of that install to install the JavaScript language package (it used to come bundled).  
 
 ## Repository Setup
 
@@ -33,7 +34,7 @@ If you are running GraalVM on macOS Catalina and may get an error such as "<COMM
 
 ### GraalVM Versions
 
-We try to keep Tortoise up-to-date with the GraalVM releases, but sometimes there are breaking changes that we haven't accommodated yet.  If you have problems getting things working you may try downgrading to a version that was known to work.  As of February 2020, Tortoise has been updated to work with GraalVM version 20.0.0, Java 8 edition.
+We try to keep Tortoise up-to-date with the GraalVM releases, but sometimes there are breaking changes that we haven't accommodated yet.  If you have problems getting things working you may try downgrading to a version that was known to work.  As of Occtober 2022, Tortoise has been updated to work with GraalVM version 22.2.0, Java 17 edition.
 
 ## Next Steps
 
