@@ -127,11 +127,13 @@ Some extensions are already bundled with NetLogo Web.  These extensions are all 
 - [[Experimental: Logging Extension]] - for logging model data to strings.
 - [[Experimental: CSV Extension]]* - for creating or splitting CSV strings.
 - Array* - A simple array data structure for models
+- Bitmap* - Manipulate image data and display it in NetLogo.
 - Fetch* - for getting data into NetLogo Web from external sources, like files and URLs.
 - Dialog* - various dialogs to interact with the user of a model.
 - ExportThe* - for converting NetLogo data into strings.
 - ImportA* - for reading imported data back into NetLogo.
 - Matrix* - matrix data type and related mathematical operations - note some primitives are still unimplemented around Eigen values and vectors.
+- Palette* - Primitives to help work with color values.
 - SendTo* - for sending data from NetLogo Web to a local file of the user's choosing.
 - Store* - for a persistent data store between model loads.
 - Table* - a key/value data structure for models
@@ -145,12 +147,10 @@ A `*` indicates the extension has a compatible NetLogo desktop version.
 The following extensions come bundled with NetLogo desktop, but are not yet supported by NetLogo Web.
 
 - Arduino
-- Bitmap
 - GIS
 - Gogo
 - LevelSpace
 - Network
-- Palette
 - Profiler
 - Python
 - R
