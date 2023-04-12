@@ -136,6 +136,7 @@ Some extensions are already bundled with NetLogo Web.  These extensions are all 
 - Palette* - Primitives to help work with color values.
 - SendTo* - for sending data from NetLogo Web to a local file of the user's choosing.
 - Store* - for a persistent data store between model loads.
+- String* - primitives to work with strings and regular expressions
 - Table* - a key/value data structure for models
 
 Info and links to docs for many of these extensions is [in the NetLogo Web release notes](http://www.netlogoweb.org/whats-new#may24th2019-v2.6.0).
