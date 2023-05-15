@@ -1,19 +1,16 @@
+The **Tortoise** project contains a compiler and a runtime engine for compiling and running NetLogo models in JavaScript environments.  It's tied closely to [the **NetLogo** desktop project](https://github.com/NetLogo/NetLogo.git) for its parser and [the **Galapagos** project](https://github.com/NetLogo/Galapagos.git) for its model view, user interface, and web site.
+
 ## Compiler
 
-The **NetLogo** project contains a parser for parsing NetLogo code into a syntax tree.
-
-- This parser code is almost entirely written in Scala.
-- It publishes the project code to JavaScript using Scala.js to create the `parserJS` artifact.
-- This setup allows NetLogo desktop and NetLogo Web to share common parsing code.
-- [The `FrontEnd` is the entry point to the NetLogo parser](https://github.com/NetLogo/NetLogo/blob/hexy/parser-core/src/main/parse/FrontEnd.scala).
+The **NetLogo** project contains a parser for parsing NetLogo code into a syntax tree.  This parser code is almost entirely written in Scala.  It publishes the project code to JavaScript using Scala.js to create the `parserJS` artifact.  This setup allows NetLogo desktop and NetLogo Web to share common parsing code.  [The `FrontEnd` is the entry point to the NetLogo parser](https://github.com/NetLogo/NetLogo/blob/hexy/parser-core/src/main/parse/FrontEnd.scala).
 
 The **Tortoise** project takes a dependency on the `parserJS` artifact, which is used by [the `Compiler` to transform NetLogo code into a syntax tree](https://github.com/NetLogo/Tortoise/blob/master/compiler/shared/src/main/scala/Compiler.scala), and then into JavaScript.  The actual entry point for use by the **Galapagos** project is [the `BrowserCompiler` which exposes JavaScript methods](https://github.com/NetLogo/Tortoise/blob/master/compiler/js/src/main/scala/BrowserCompiler.scala).
 
-Most of the Tortoise compiler code is written in Scala, with some small bits in JavaScript when necessary.  But it is important to remember that the compiler is translating code into JavaScript.
+Most of the Tortoise compiler code is written in Scala, with some small bits in JavaScript when necessary.  But it is important to remember that the compiler is translating NetLogo code into JavaScript and will itself be compiled to JavaScript with Scala.js.
 
 ## Engine
 
-Tortoise also contains [an `engine`](https://github.com/NetLogo/Tortoise/tree/master/engine/src/main/coffee/engine) that duplicates the NetLogo runtime environment.  The entry point for the engine is [the `MiniWorkspace` class](https://github.com/NetLogo/Tortoise/blob/master/engine/src/main/coffee/engine/workspace.coffee).  The compiler takes care of making sure everything the `MiniWorkspace` needs is setup and then passed in at runtime when the JavaScript is executed.
+[The Tortoise `engine`](https://github.com/NetLogo/Tortoise/tree/master/engine/src/main/coffee/engine) duplicates much of the NetLogo runtime environment.  The entry point for the engine is [the `MiniWorkspace` class](https://github.com/NetLogo/Tortoise/blob/master/engine/src/main/coffee/engine/workspace.coffee).  The compiler takes care of making sure everything the `MiniWorkspace` needs is setup and then passed in at runtime when the JavaScript is executed.
 
 - This is the code that actually runs when a statement or command is executed in order to update the model state.
 - This code is almost entirely CoffeeScript, with some regular JavaScript thrown in (as that is the final output language).
@@ -56,6 +53,16 @@ On the Galapagos side, `tortoise-engine.js` is served as a renamed `netlogo-engi
 
 ## Engine Notes
 
+### State
+
+The main model state is maintained by the Tortoise engine in [an instance of the `World` class](https://github.com/NetLogo/Tortoise/blob/master/engine/src/main/coffee/engine/core/world.coffee), stored as the `world` global (also available via the `workspace` global as `workspace.world`).
+
+The state of the widgets is all kept by the Galapagos code (or whatever is using the engine), and the engine is simply asked to execute certain code without necessarily knowing that it's from a forever button and polled for updates.
+
+The state of the widgets is generally not important to the engine code.  Monitors and labels are UI-only, plots and the view can be exported by the engine but that code comes from the shims, and buttons simply cause code to run.  That leaves the global variable widgets, and when those change the appropriate values are set in the observer's variable list by Galapagos, so the engine has the appropriate updated values.
+
+Galapagos does maintain its own representation of the model state, that is the `AgentModel` class.  It applies the updates it gets from polling to an instance of that class then uses it to do things like draw the turtles in the world.  This actually happens in [the `view-controller.coffee` in the `update()` method](https://github.com/NetLogo/Galapagos/blob/master/app/assets/javascripts/beak/widgets/draw/view-controller.coffee).  As of this writing in May 2023 I (Jeremy B) don't know exactly why this separate structure is used for the view updates, instead of directly accessing the `world` to query the necessary information; it could be to ease the process of drawing the view or it was originally done to ease cross-testing with NetLogo desktop (via the generated updates) and wound up getting used for the view, too.
+
 ### Runtime Error and Type Checking
 
 [Runtime error and type checking is incomplete](https://github.com/NetLogo/Tortoise/issues/184).
@@ -82,7 +89,7 @@ The bundles use a simple key/value system to store messages.  The keys use under
 
 ### Module System and Bundling
 
-We're using [Browserify](http://browserify.org/).  Browserify uses the same module system as Node.js, which allows usu to leverage Node/NPM libraries.  It also bundles the engine code and the libraries together into one JavaScript file for easy distribution.
+We're using [Browserify](http://browserify.org/).  Browserify uses the same module system as Node.js, which allows us to leverage Node/NPM libraries.  It also bundles the engine code and the libraries together into one JavaScript file for easy distribution.
 
 Because the `require()` used for Tortoise and Browserify is not the "real" `require()` when things are running in a web browser, we need to take an extra step when translating the engine code for release.  We use a custom Grunt task to rename all instances of `require()` in the engine code to `tortoise_require()` which will get the engine components finding each other at runtime inside the browser.
 
