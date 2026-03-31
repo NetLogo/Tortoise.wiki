@@ -5,10 +5,14 @@ In order to get started contributing to Tortoise, you'll need to get your system
 - [Install Git](https://git-scm.com/downloads), which is our source control client.
 - [Install SBT](http://www.scala-sbt.org/), which is our build and testing tool.
 - [Install Node and NPM](https://nodejs.org/en/download/), which is used by the the Tortoise engine project.  Version 14 is required and 16 recommended.
-- [Install GraalVM](https://www.graalvm.org/downloads/), which is the Java runtime and Javascript environment used by Tortoise.  Community Edition should work fine.
-    - A good place to install it is alongside whatever other Java JDKs you may have installed.
-    - Example install location on macOS: `/Library/Java/JavaVirtualMachines/graalvm-ce-java17-22.2.0/`
-    - You will need to run `gu install js` in the `bin` folder of that install to install the JavaScript language package (it used to come bundled).
+- [Install SDKMAN!](https://sdkman.io/install), which is used to manage the GraalVM installation.
+- Install GraalVM CE 25 via SDKMAN!:
+
+    ```
+    sdk install java 25.0.2-graalce
+    ```
+
+    This installs GraalVM Community Edition 25.0.2 (Java 25), which is the Java runtime and JavaScript environment used by Tortoise.  The `sbt.sh` script will automatically select this version when building.
 
 ## Repository Setup
 
@@ -18,21 +22,16 @@ In order to get started contributing to Tortoise, you'll need to get your system
 
 ## GraalVM Setup
 
-Tortoise uses the GraalVM SDK in order to use the Graal Javascript compiler and runtime to test the Javascript code that Tortoise generates.  To setup the GraalVM SDK to compile and test the Tortoise projects:
+Tortoise uses the GraalVM SDK in order to use the Graal Javascript compiler and runtime to test the Javascript code that Tortoise generates.  The `sbt.sh` script handles selecting the correct GraalVM version automatically via SDKMAN!.
 
-- Add a `GRAAL_HOME` environment variable for the path that you installed GraalVM to, with the `/Contents/Home` subfolder appended.
-    - Example `~/.bash_profile` entry on macOS: `export GRAAL_HOME='/Library/Java/JavaVirtualMachines/graalvm-ce-java8-20.0.0/Contents/Home'`
-- In your terminal of choice, browse to the Tortoise repository folder and run `./sbt.sh` to start the `sbt` build tool for Tortoise using the GraalVM specified by your `GRAAL_HOME` variable.
-- Launch SBT by running `./sbt.sh`.
-    - Run `./sbt.sh` and **not** `sbt`.  The `./sbt.sh` shell script handles some pathing and other issues that you probably don't want to deal with.
+- In your terminal of choice, browse to the Tortoise repository folder and run `./sbt.sh` to start the `sbt` build tool for Tortoise.
+    - Run `./sbt.sh` and **not** `sbt`.  The `./sbt.sh` shell script uses SDKMAN! to activate GraalVM CE 25 and handles some pathing and other issues that you probably don't want to deal with.
 
 In the `sbt.sh` console you started, try running `compilerJVM/compile` or `netLogoWeb/testOnly *TestReporters` to confirm everything is working.
 
-If you are running GraalVM on macOS Catalina and may get an error such as "<COMMAND> cannot be opened because the developer cannot be verified".  You will need to run a command to remove the quarantine from your GraalVM directory: `sudo xattr -r -d com.apple.quarantine $GRAAL_HOME`.
-
 ### GraalVM Versions
 
-We try to keep Tortoise up-to-date with the GraalVM releases, but sometimes there are breaking changes that we haven't accommodated yet.  If you have problems getting things working you may try downgrading to a version that was known to work.  As of Occtober 2022, Tortoise has been updated to work with GraalVM version 22.2.0, Java 17 edition.
+We try to keep Tortoise up-to-date with the GraalVM releases, but sometimes there are breaking changes that we haven't accommodated yet.  If you have problems getting things working you may try downgrading to a version that was known to work.  As of March 2026, Tortoise has been updated to work with GraalVM Community Edition 25.0.2, Java 25 (SDKMAN! identifier: `25.0.2-graalce`).
 
 ## Next Steps
 
