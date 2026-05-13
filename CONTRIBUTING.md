@@ -10,7 +10,7 @@ Before contributing code, read the [[Architecture]] overview and get your local 
 
 ## Git Usage and Branching
 
-Development follows standard git best practices: use atomic commits with clear messages and do work on side branches instead of `master`.  Good branch name patterns are `wip-feature-name` (for "work in progress") and `topic-feature-name` for larger-scoped work.
+Development follows standard git best practices: use atomic commits with clear messages and do work on side branches instead of `main`.  Good branch name patterns are `wip-feature-name` (for "work in progress") and `topic-feature-name` for larger-scoped work.
 
 ## Testing
 
