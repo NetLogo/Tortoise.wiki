@@ -131,9 +131,12 @@ Some extensions are already bundled with NetLogo Web.  These extensions are all 
 - Fetch* - for getting data into NetLogo Web from external sources, like files and URLs.
 - Dialog* - various dialogs to interact with the user of a model.
 - ExportThe* - for converting NetLogo data into strings.
+- GIS* - for working with GIS geographic data
 - ImportA* - for reading imported data back into NetLogo.
 - Matrix* - matrix data type and related mathematical operations - note some primitives are still unimplemented around Eigen values and vectors.
+- Network (NW)* - provides a large set of network analysis tools.
 - Palette* - Primitives to help work with color values.
+- Rnd* - the ability to do roulette wheel selection.
 - SendTo* - for sending data from NetLogo Web to a local file of the user's choosing.
 - Store* - for a persistent data store between model loads.
 - String* - primitives to work with strings and regular expressions
@@ -148,14 +151,11 @@ A `*` indicates the extension has a compatible NetLogo desktop version.
 The following extensions come bundled with NetLogo desktop, but are not yet supported by NetLogo Web.
 
 - Arduino
-- GIS
 - Gogo
 - LevelSpace
-- Network
 - Profiler
 - Python
 - R
-- Rnd
 - Sound
 - Time
 - Vid
