@@ -119,32 +119,33 @@ Once you're ready to publish your changes to test them out in a real environment
 
 ## Bundled Extensions
 
-Some extensions are already bundled with NetLogo Web.  These extensions are all experiemental and subject to change:
+Some extensions are already bundled with NetLogo Web.  This first list of extensions are experimental and subject to change:
 
 - HTTP Req Extension - for sending HTTP requests.
 - CODAP Extension - for interacting with the CODAP service.
 - NLMAP Extension - a basic map or dictionary data type.
 - [[Experimental: Logging Extension]] - for logging model data to strings.
-- [[CSV Extension]]* - for creating or splitting CSV strings.
-- Array* - A simple array data structure for models
-- Bitmap* - Manipulate image data and display it in NetLogo.
-- Fetch* - for getting data into NetLogo Web from external sources, like files and URLs.
-- Dialog* - various dialogs to interact with the user of a model.
-- ExportThe* - for converting NetLogo data into strings.
-- GIS* - for working with GIS geographic data
-- ImportA* - for reading imported data back into NetLogo.
-- Matrix* - matrix data type and related mathematical operations - note some primitives are still unimplemented around Eigen values and vectors.
-- Network (NW)* - provides a large set of network analysis tools.
-- Palette* - Primitives to help work with color values.
-- Rnd* - the ability to do roulette wheel selection.
-- SendTo* - for sending data from NetLogo Web to a local file of the user's choosing.
-- Store* - for a persistent data store between model loads.
-- String* - primitives to work with strings and regular expressions
-- Table* - a key/value data structure for models
+
+These extensions are re-implementations of existing extensions from NetLogo desktop.  As much as possible we try to implement the same primitives and the same behavior between the version, so models run the same in desktop and in NetLogo Web.
+
+- Array - A simple array data structure for models
+- Bitmap - Manipulate image data and display it in NetLogo.
+- CSV Extension - for creating or splitting CSV strings.
+- Dialog - various dialogs to interact with the user of a model.
+- ExportThe - for converting NetLogo data into strings.
+- Fetch - for getting data into NetLogo Web from external sources, like files and URLs.
+- GIS - for working with GIS geographic data
+- ImportA - for reading imported data back into NetLogo.
+- Matrix - matrix data type and related mathematical operations - note some primitives are still unimplemented around Eigen values and vectors.
+- Network (NW) - provides a large set of network analysis tools.
+- Palette - Primitives to help work with color values.
+- Rnd - the ability to do roulette wheel selection.
+- SendTo - for sending data from NetLogo Web to a local file of the user's choosing.
+- Store - for a persistent data store between model loads.
+- String - primitives to work with strings and regular expressions
+- Table - a key/value data structure for models
 
 Info and links to docs for many of these extensions is [in the NetLogo Web release notes](http://www.netlogoweb.org/whats-new#may24th2019-v2.6.0).
-
-A `*` indicates the extension has a compatible NetLogo desktop version.
 
 ## Unimplemented Extensions
 
