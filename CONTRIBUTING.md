@@ -6,7 +6,7 @@ To get started, [sign the Contributor License Agreement](https://cla-assistant.i
 
 We accept contributions through the [fork-and-pull](https://help.github.com/articles/using-pull-requests/#fork--pull) methodology.  Fork the relevant repository and submit pull requests for contributions you'd like to see merged.
 
-Before contributing code, read the [[Architecture]] overview and get your local environment [[Building and Running]].
+Before contributing code, read the [[Architecture]] overview and get your local environment [[Building and Running]].  Also read [[Parity and Divergence]], which covers how we hold NetLogo Web and desktop to identical results and the cases where we deliberately do not.
 
 ## Git Usage and Branching
 
@@ -20,7 +20,7 @@ Galapagos includes some automated tests, but at the moment most feature testing 
 
 ### Tortoise
 
-Tortoise has an extensive test suite.  See [[Tortoise Tests]] for details on running docking tests, language tests, model dump checks, and the quick-test script to run before finalizing PRs.
+Tortoise has an extensive test suite.  See [[Tortoise Tests]] for details on running docking tests, language tests, model dump checks, and the quick-test script to run before finalizing PRs.  Docking tests are the first place to reach for on a "this model behaves differently in the browser" report, but note that the harness substitutes Java's `StrictMath` for the browser's `Math`, so a model can dock clean and still diverge in a real browser.  [[Parity and Divergence]] explains why and how to triage it.
 
 ## Publishing Tortoise Changes to Galapagos
 

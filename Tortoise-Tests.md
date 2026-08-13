@@ -4,6 +4,7 @@ There are a few categories the Tortoise tests are divided into.
 
 - The docking tests for NetLogo code snippets lives in the [`netlogo-web/src/test/scala/dock`](https://github.com/NetLogo/Tortoise/tree/master/netlogo-web/src/test/scala/dock) folder.
 - The docking tests for full model run comparisons are defined in [`TestModels.scala`](https://github.com/NetLogo/Tortoise/blob/master/netlogo-web/src/test/scala/dock/TestModels.scala).
+- Docking has known blind spots: the harness runs the engine on Java's `StrictMath` rather than the browser's `Math`, and models using `every`, `timer`, or the mouse primitives cannot be docked at all.  See [[Parity and Divergence]] before treating a clean docking run as proof a model is safe in the browser.
 
 **Language tests** are tests that run NetLogo code snippets directly and contain assertions as to what the results should be.  Most of the language tests are [actually defined in NetLogo desktop](https://github.com/NetLogo/NetLogo/wiki/Language-tests) and are imported for use by Tortoise.
 
